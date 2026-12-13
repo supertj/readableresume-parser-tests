@@ -1,6 +1,7 @@
 // The checklist on /ats-resume-checker. Ten counted checks, each either read straight from what
 // OpenResume extracted or measured on the PDF's text layer, plus a few facts shown but not counted.
-// No score: the user decided on "N of 10 passed" so every point is something they can see and fix.
+// The ATS score is "N of 10 passed", not a number out of 100 (user decided, 2026-12-14): every point
+// is a check they can see and fix.
 //
 // SPDX-License-Identifier: AGPL-3.0-only
 
@@ -49,6 +50,14 @@ export interface CheckReport {
 const EXPERIENCE_KEYWORDS = ["work", "experience", "employment", "history", "job"]
 const EDUCATION_KEYWORDS = ["education"]
 const SKILL_KEYWORDS = ["skill"]
+
+// Example headings in the fix for a missing experience section (check-copy.tsx). The match is a
+// substring test, so a heading can look unusual and still pass: "Where I've Worked", once used
+// here as a heading that gets missed, contains "work". checks.test.ts runs these through the check.
+export const EXPERIENCE_HEADING_EXAMPLES = {
+  missed: ["Where I've Been", "Stage and Screen"],
+  found: "Theatre Experience",
+}
 
 const hasKeyword = (title: string, keywords: string[]) => keywords.some((keyword) => title.toLowerCase().includes(keyword))
 
@@ -291,7 +300,7 @@ export function runChecks(read: PdfRead, parsed: ParsedResume): CheckReport {
       "symbols",
       read,
       UNREADABLE,
-      (examples, count) => `${plural(count, "spot")} where the text has a symbol no parser can read, such as ${examples.join(", ")}.`,
+      (examples, count) => `${plural(count, "spot")} where the text has a symbol with no letter behind it, such as ${examples.join(", ")}.`,
       "No unreadable symbols in the text."
     ),
   ]
@@ -311,7 +320,7 @@ export function runChecks(read: PdfRead, parsed: ParsedResume): CheckReport {
       id: "location",
       detail: profile.location
         ? `Read as ${quote(profile.location)}.`
-        : "None read. OpenResume only reads US-style “City, ST”.",
+        : "None read. OpenResume looks for a US-style “City, ST”.",
     },
   ]
 

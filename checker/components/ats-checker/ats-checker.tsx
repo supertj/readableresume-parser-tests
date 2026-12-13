@@ -20,6 +20,7 @@ import {
 import { FieldReadout, TextReadout } from "@/components/ats-checker/readout"
 import { Container } from "@/components/layout/container"
 import { Button } from "@/components/ui/button"
+import { SkeletonLine } from "@/components/ui/skeleton"
 import type { CheckReport, CheckResult } from "@/lib/ats-checker/checks"
 import type { CheckFailure, CheckRequest, CheckResponse } from "@/lib/ats-checker/messages"
 import type { ParsedResume } from "@/lib/ats-checker/parse"
@@ -32,7 +33,8 @@ const SAMPLE = { url: "/samples/Jakes-Resume-US-Letter.pdf", name: "Jakes-Resume
 type Source = "upload" | "sample"
 type State =
   | { phase: "idle" }
-  | { phase: "working"; fileName: string }
+  // placeholder: hold the results' space while this check runs (see <ResultsSkeleton> for when)
+  | { phase: "working"; fileName: string; placeholder: boolean }
   | { phase: "done"; fileName: string; parsed: ParsedResume; report: CheckReport }
   | { phase: "failed"; fileName: string; reason: CheckFailure }
 
@@ -133,7 +135,7 @@ export function AtsChecker({ children }: { children: React.ReactNode }) {
     const isCurrent = begin()
     // Turn away an oversized file by its size alone, without reading it into memory first
     if (file.size > MAX_BYTES) return fail(file.name, "too-large", "upload")
-    setState({ phase: "working", fileName: file.name })
+    setState({ phase: "working", fileName: file.name, placeholder: state.phase === "done" })
     try {
       const bytes = await file.arrayBuffer()
       if (isCurrent()) run(file.name, bytes, "upload", isCurrent)
@@ -146,7 +148,7 @@ export function AtsChecker({ children }: { children: React.ReactNode }) {
     const isCurrent = begin()
     const download = new AbortController()
     downloadRef.current = download
-    setState({ phase: "working", fileName: SAMPLE.name })
+    setState({ phase: "working", fileName: SAMPLE.name, placeholder: true })
     try {
       const response = await fetch(SAMPLE.url, { signal: download.signal })
       if (!response.ok) throw new Error(String(response.status))
@@ -208,6 +210,8 @@ export function AtsChecker({ children }: { children: React.ReactNode }) {
           </div>
         </Container>
       </section>
+
+      {state.phase === "working" && state.placeholder && <ResultsSkeleton />}
 
       {state.phase === "done" && (
         <Results
@@ -283,7 +287,7 @@ function Sheet({
             <Check className="size-6" aria-hidden="true" />
           </span>
           <p className="mt-5 text-xl font-semibold text-foreground">
-            {state.report.passed} of {state.report.counted} checks passed
+            ATS score: {state.report.passed} of {state.report.counted}
           </p>
           <p className="mt-2 max-w-full truncate text-sm text-muted-foreground">{state.fileName}</p>
           <Button size="hero" className="mt-6 w-full sm:w-auto" onClick={onChoose}>
@@ -329,6 +333,51 @@ function CheckRow({ check }: { check: CheckResult }) {
   )
 }
 
+// One placeholder row per check
+const CHECK_IDS = Object.keys(CHECK_TITLE)
+
+// Stands in for the results while a file is read, laid out like the top of <Results>: the heading
+// row and one row per check. The results go in under the sheet and push the rest of the page down,
+// and a shift more than 500ms after the last click counts against the page (a sample check
+// measured 0.25 CLS on 2026-10-20, the limit is 0.1). So it's shown only where it helps:
+// - the sample button: it goes in right after the click, which doesn't count, and the results
+//   then fill it in place;
+// - a check that replaces results already on screen: the old results give way to it instead of
+//   collapsing, and the new ones fill it in place.
+// Not for a first upload: a file picked in the dialog or dropped on the sheet isn't a click on the
+// page, so putting it in would count just like the results do, and a failed check would then
+// collapse it for a second shift (cross-review, 2026-10-21). Keep this in step with <Results> and
+// <CheckRow>.
+function ResultsSkeleton() {
+  return (
+    <section aria-hidden="true" className="py-12 md:py-16">
+      <Container>
+        <div className="mx-auto max-w-3xl">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div className="min-w-0">
+              <SkeletonLine className="h-9" barWidth="w-64" />
+              <SkeletonLine className="mt-2 h-6" barWidth="w-80" />
+            </div>
+            <div className="h-10 w-full rounded-full bg-muted sm:w-40" />
+          </div>
+
+          <ul className="mt-8 divide-y divide-border rounded-xl border border-border bg-background">
+            {CHECK_IDS.map((id) => (
+              <li key={id} className="flex gap-4 px-5 py-4 md:px-6">
+                <span className="mt-0.5 size-6 shrink-0 rounded-full bg-muted" />
+                <div className="min-w-0 flex-1">
+                  <SkeletonLine className="h-6" barWidth="w-40" />
+                  <SkeletonLine className="mt-1 h-6" barWidth="w-3/4" />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Container>
+    </section>
+  )
+}
+
 function Results({
   headingRef,
   fileName,
@@ -353,7 +402,7 @@ function Results({
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="min-w-0">
               <h2 id="results-heading" ref={headingRef} tabIndex={-1} className="scroll-mt-24 focus:outline-none">
-                {report.passed} of {report.counted} checks passed
+                ATS score: {report.passed} of {report.counted}
               </h2>
               <p className="mt-2 truncate text-base text-muted-foreground">{fileName}, read in your browser by OpenResume</p>
             </div>

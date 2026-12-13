@@ -4,7 +4,7 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
 
-import { findColumnGutter, runChecks } from "./checks.ts"
+import { EXPERIENCE_HEADING_EXAMPLES, findColumnGutter, runChecks } from "./checks.ts"
 import type { ParsedResume } from "./parse.ts"
 import type { PdfRead, PlacedItem } from "./read-pdf.ts"
 
@@ -79,6 +79,21 @@ test("an international phone in the contact lines counts; a date range doesn't",
 
   const datesOnly = runChecks(read(), parsed({ phone: "", contactLines: ["Jordan Avery", "2019 - 2021 ‖ 2015 - 2019"] }))
   assert.equal(statusOf(datesOnly, "phone")?.status, "fail")
+})
+
+test("the headings the experience fix gives as examples behave as it says", () => {
+  // The match is a substring test, so these run through the real check rather than being trusted
+  const withHeading = (title: string) => {
+    const base = parsed()
+    return { ...base, sections: base.sections.map((section) => (section.title === "EXPERIENCE" ? { ...section, title } : section)) }
+  }
+  for (const heading of EXPERIENCE_HEADING_EXAMPLES.missed) {
+    assert.equal(statusOf(runChecks(read(), withHeading(heading)), "experience")?.status, "fail", heading)
+    assert.equal(statusOf(runChecks(read(), withHeading(heading.toUpperCase())), "experience")?.status, "fail", heading)
+  }
+  assert.equal(statusOf(runChecks(read(), withHeading(EXPERIENCE_HEADING_EXAMPLES.found)), "experience")?.status, "pass")
+  // The example this replaced: "work" is one of the keywords, so it was never missed
+  assert.equal(statusOf(runChecks(read(), withHeading("Where I've Worked")), "experience")?.status, "pass")
 })
 
 test("no jobs skips the date check and leaves it out of the count", () => {
