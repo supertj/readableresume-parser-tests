@@ -6,7 +6,7 @@
       "phone": "(412) 555-0175",
       "location": "Pittsburgh, PA",
       "url": "linkedin.com/in/hannahkowalski",
-      "summary": "Lead barista with three years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush."
+      "summary": "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush."
     },
     "workExperiences": [
       {
@@ -14,7 +14,7 @@
         "jobTitle": "Lead Barista",
         "date": "Apr 2024 – Present",
         "descriptions": [
-          "Make about 300 drinks on a typical weekday morning shift alongside two other baristas",
+          "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
           "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
           "Trained seven new baristas on espresso, milk steaming and our drink recipes",
           "Count the drawer and place the weekly milk and pastry orders, keeping waste under budget"
@@ -87,7 +87,7 @@
     "hannah.kowalski@example.com",
     "linkedin.com/in/hannahkowalski",
     "SUMMARY",
-    "Lead barista with three years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush.",
+    "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush.",
     "EXPERIENCE",
     {
       "anyOrder": [
@@ -97,7 +97,7 @@
         "Pittsburgh, PA"
       ]
     },
-    "Make about 300 drinks on a typical weekday morning shift alongside two other baristas",
+    "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
     "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
     "Trained seven new baristas on espresso, milk steaming and our drink recipes",
     "Count the drawer and place the weekly milk and pastry orders, keeping waste under budget",
@@ -133,7 +133,7 @@
   "font": "Times New Roman",
   "expectedPages": 1,
   "bulletTexts": [
-    "Make about 300 drinks on a typical weekday morning shift alongside two other baristas",
+    "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
     "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
     "Trained seven new baristas on espresso, milk steaming and our drink recipes",
     "Count the drawer and place the weekly milk and pastry orders, keeping waste under budget",

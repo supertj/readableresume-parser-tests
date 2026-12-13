@@ -4,10 +4,10 @@
   "doc": "resume",
   "paper": "letter",
   "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
-  "source": "https://docs.google.com/document/d/1rk3Ow-NWc9wckQHGBmXKuKN-ZnD3eWclg4ml9-9HtI0/export?format=pdf",
-  "pdfSha256": "3c02da8a755ffb8612fe24ed87ca3d6faa32adf49010cea9f8123019132e22c8",
-  "docxSha256": "cc910a12ab2aaccb253056f905510f094328580f385887a93858e78075bb00a6",
-  "runAt": "2026-12-13T19:37:49+00:00",
+  "source": "https://docs.google.com/document/d/1skpws7mBQyb9yUuFA7-ulEuO_HFfymUUbmozdVoIjZw/export?format=pdf",
+  "pdfSha256": "a2d650fd0e3e53534b7af9a938f3c4db3885b1386013ecb2ebfe617df1d07843",
+  "docxSha256": "a59dfa63e261db6f9a5add9a7445e808898241660b4df8e2ee934a846a0c4567",
+  "runAt": "2026-12-13T20:08:00+00:00",
   "tools": {
     "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
     "pdfjsDist": "3.7.107",
@@ -31,7 +31,7 @@
     "unexpected": [],
     "whitespaceFonts": {
       "TimesNewRomanPS-BoldMT": 20,
-      "TimesNewRomanPSMT": 216,
+      "TimesNewRomanPSMT": 217,
       "TimesNewRomanPS-ItalicMT": 5
     },
     "notEmbedded": [],
@@ -48,8 +48,8 @@
       "Brianna Lewis",
       "Louisville, KY | (502) 555-0164 | brianna.lewis@example.com | linkedin.com/in/briannalewis",
       "SUMMARY",
-      "Head cashier with three years on a busy grocery front end. Fast, accurate on cash and comfortable training",
-      "new cashiers and handling returns and price questions.",
+      "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new",
+      "cashiers and resolve returns and price questions.",
       "EXPERIENCE",
       "Lindell Fresh Market Louisville, KY",
       "Head Cashier Jan 2025 – Present",
@@ -131,8 +131,8 @@
       },
       {
         "path": "profile.summary",
-        "expected": "Head cashier with three years on a busy grocery front end. Fast, accurate on cash and comfortable training new cashiers and handling returns and price questions.",
-        "actual": "Head cashier with three years on a busy grocery front end. Fast, accurate on cash and comfortable training new cashiers and handling returns and price questions.",
+        "expected": "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new cashiers and resolve returns and price questions.",
+        "actual": "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new cashiers and resolve returns and price questions.",
         "ok": true
       },
       {
@@ -372,8 +372,8 @@
       "Brianna Lewis",
       "Louisville, KY | (502) 555-0164 | brianna.lewis@example.com | linkedin.com/in/briannalewis",
       "SUMMARY",
-      "Head cashier with three years on a busy grocery front end. Fast, accurate on cash and comfortable training",
-      "new cashiers and handling returns and price questions.",
+      "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new",
+      "cashiers and resolve returns and price questions.",
       "EXPERIENCE",
       "Lindell Fresh Market ‖ Louisville, KY",
       "Head Cashier ‖ Jan 2025 – Present",

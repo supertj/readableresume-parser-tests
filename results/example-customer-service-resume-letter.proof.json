@@ -4,10 +4,10 @@
   "doc": "resume",
   "paper": "letter",
   "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
-  "source": "https://docs.google.com/document/d/1IFCia7R3cSfmkXVuJ6b5c3BspmLhlD5WuomZqjetsWY/export?format=pdf",
-  "pdfSha256": "236917f351e936258df0a70db96ac290ef180d6dfc2d8de12a6423bd0729fca4",
-  "docxSha256": "da24d567ac51129f961cf4d1bd0c8b1bcb6cd1f00696a19ff3369a30f5970915",
-  "runAt": "2026-12-13T19:37:51+00:00",
+  "source": "https://docs.google.com/document/d/1xJ_-A0fMTOn_1US3Ky2cBBSVhxYGrKUxTyIMpmJJDf4/export?format=pdf",
+  "pdfSha256": "28db3178af8012047ba54d79f0926b028f7a25e75ee90ab8b46486a4eeb10f16",
+  "docxSha256": "1f384b5291be2c565d940539a822bbc46ae22283db95ef5811c039c399bf86b1",
+  "runAt": "2026-12-13T20:08:02+00:00",
   "tools": {
     "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
     "pdfjsDist": "3.7.107",
@@ -31,7 +31,7 @@
     "unexpected": [],
     "whitespaceFonts": {
       "Arial-BoldMT": 18,
-      "ArialMT": 232,
+      "ArialMT": 238,
       "Arial-ItalicMT": 8
     },
     "notEmbedded": [],
@@ -48,8 +48,8 @@
       "Marcus Reed",
       "Kansas City, MO | (816) 555-0129 | marcus.reed@example.com | linkedin.com/in/marcusreedcs",
       "SUMMARY",
-      "Customer service representative with four years answering billing, order and account questions by phone,",
-      "chat and email. Steady satisfaction scores and the go-to person for escalated calls on my team.",
+      "Customer service representative with five years answering billing, order and account questions by phone,",
+      "chat and email. I take escalated calls for a team of 14 and kept a 94% satisfaction score over the past year.",
       "EXPERIENCE",
       "Prairieline Home Internet Kansas City, MO",
       "Customer Service Representative Feb 2023 – Present",
@@ -133,8 +133,8 @@
       },
       {
         "path": "profile.summary",
-        "expected": "Customer service representative with four years answering billing, order and account questions by phone, chat and email. Steady satisfaction scores and the go-to person for escalated calls on my team.",
-        "actual": "Customer service representative with four years answering billing, order and account questions by phone, chat and email. Steady satisfaction scores and the go-to person for escalated calls on my team.",
+        "expected": "Customer service representative with five years answering billing, order and account questions by phone, chat and email. I take escalated calls for a team of 14 and kept a 94% satisfaction score over the past year.",
+        "actual": "Customer service representative with five years answering billing, order and account questions by phone, chat and email. I take escalated calls for a team of 14 and kept a 94% satisfaction score over the past year.",
         "ok": true
       },
       {
@@ -380,8 +380,8 @@
       "Marcus Reed",
       "Kansas City, MO | (816) 555-0129 | marcus.reed@example.com | linkedin.com/in/marcusreedcs",
       "SUMMARY",
-      "Customer service representative with four years answering billing, order and account questions by phone,",
-      "chat and email. Steady satisfaction scores and the go-to person for escalated calls on my team.",
+      "Customer service representative with five years answering billing, order and account questions by phone,",
+      "chat and email. I take escalated calls for a team of 14 and kept a 94% satisfaction score over the past year.",
       "EXPERIENCE",
       "Prairieline Home Internet ‖ Kansas City, MO",
       "Customer Service Representative ‖ Feb 2023 – Present",
