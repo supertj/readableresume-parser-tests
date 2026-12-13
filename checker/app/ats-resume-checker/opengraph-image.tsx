@@ -1,7 +1,7 @@
 import { getFile } from "@/lib/catalog"
 import { OG_CONTENT_TYPE, OG_SIZE, shareImage } from "@/lib/og"
 
-export const alt = "A resume PDF and the result of the ReadableResume ATS checker: 10 of 10 checks passed"
+export const alt = "A resume PDF and the result of the ReadableResume ATS checker: ATS score 10 of 10"
 export const size = OG_SIZE
 export const contentType = OG_CONTENT_TYPE
 
@@ -12,7 +12,7 @@ export default async function Image() {
     title: "Free ATS resume checker",
     pages: [resume],
     readout: {
-      headline: "10 of 10 checks passed",
+      headline: "ATS score: 10 of 10",
       detail: "Read in the browser by the open-source OpenResume parser. Nothing uploaded.",
       checked: true,
     },
