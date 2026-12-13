@@ -4,10 +4,10 @@
   "doc": "resume",
   "paper": "letter",
   "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
-  "source": "https://docs.google.com/document/d/1xJ_-A0fMTOn_1US3Ky2cBBSVhxYGrKUxTyIMpmJJDf4/export?format=pdf",
-  "pdfSha256": "28db3178af8012047ba54d79f0926b028f7a25e75ee90ab8b46486a4eeb10f16",
-  "docxSha256": "1f384b5291be2c565d940539a822bbc46ae22283db95ef5811c039c399bf86b1",
-  "runAt": "2026-12-13T20:08:02+00:00",
+  "source": "https://docs.google.com/document/d/1GPDawHBRt0Bx468sMsVcoV2auFc5J3n8gjV0CJLtUTM/export?format=pdf",
+  "pdfSha256": "94a0d6c78ce855b483715640424895d2ca57379da0b77c33da1410585a48950c",
+  "docxSha256": "e973155de1e315f54f20017ebbbb89399ca5ae674de954ff62b450ee9adc83fd",
+  "runAt": "2026-12-13T20:39:27+00:00",
   "tools": {
     "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
     "pdfjsDist": "3.7.107",
@@ -60,7 +60,7 @@
       "• Wrote eight help articles on common billing questions; billing calls on those topics fell by about a fifth",
       "Kestrel Trail Outfitters Overland Park, KS",
       "Customer Support Specialist Aug 2021 – Jan 2023",
-      "• Answered about 40 email and chat tickets a day about orders, returns and sizing in Zendesk",
+      "• Handled roughly 40 Zendesk tickets a day by email and chat, covering orders, returns and sizing",
       "• Processed refunds and replacements and followed up with customers until each case closed",
       "• Helped train six seasonal agents for the holiday rush",
       "Northfield Grocery Co. Lee's Summit, MO",
@@ -199,8 +199,8 @@
       },
       {
         "path": "workExperiences[1].descriptions[0]",
-        "expected": "Answered about 40 email and chat tickets a day about orders, returns and sizing in Zendesk",
-        "actual": "Answered about 40 email and chat tickets a day about orders, returns and sizing in Zendesk",
+        "expected": "Handled roughly 40 Zendesk tickets a day by email and chat, covering orders, returns and sizing",
+        "actual": "Handled roughly 40 Zendesk tickets a day by email and chat, covering orders, returns and sizing",
         "ok": true
       },
       {
@@ -392,7 +392,7 @@
       "• ‖ Wrote eight help articles on common billing questions; billing calls on those topics fell by about a fifth",
       "Kestrel Trail Outfitters ‖ Overland Park, KS",
       "Customer Support Specialist ‖ Aug 2021 – Jan 2023",
-      "• ‖ Answered about 40 email and chat tickets a day about orders, returns and sizing in Zendesk",
+      "• ‖ Handled roughly 40 Zendesk tickets a day by email and chat, covering orders, returns and sizing",
       "• ‖ Processed refunds and replacements and followed up with customers until each case closed",
       "• ‖ Helped train six seasonal agents for the holiday rush",
       "Northfield Grocery Co. ‖ Lee's Summit, MO",
