@@ -1,0 +1,373 @@
+{
+  "file": "example-caregiver-resume-letter",
+  "template": "example-caregiver",
+  "doc": "resume",
+  "paper": "letter",
+  "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
+  "source": "https://docs.google.com/document/d/1VWD-ITZoA_yyGySarx2shcf2svFtM8HPfZusoUzsDi0/export?format=pdf",
+  "pdfSha256": "36a607cf8af4a3664d3d3502fa500dff7b86e885783bb4a18b6a092a983699e3",
+  "docxSha256": "c7dcb082ece1d880cfe482b5e71d197c16061506436d43c4fa6b8b16b57cafb3",
+  "runAt": "2026-12-13T19:37:49+00:00",
+  "tools": {
+    "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "pdfjsDist": "3.7.107",
+    "node": "v26.3.0",
+    "pdfminerSix": "20260107",
+    "pythonDocx": "1.2.0"
+  },
+  "pages": {
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  "pageFill": 0.534,
+  "fonts": {
+    "expected": "Verdana",
+    "found": [
+      "Verdana",
+      "Verdana-Bold",
+      "Verdana-Italic"
+    ],
+    "unexpected": [],
+    "whitespaceFonts": {
+      "Verdana-Bold": 15,
+      "Verdana": 187,
+      "ArialMT": 18,
+      "Verdana-Italic": 9
+    },
+    "notEmbedded": [],
+    "ok": true
+  },
+  "c2Text": {
+    "forbiddenChars": [],
+    "splitWords": [],
+    "notFoundInOrder": [],
+    "missingOccurrences": [],
+    "unexpectedText": "",
+    "ok": true,
+    "firstLines": [
+      "Gloria Mensah",
+      "Tampa, FL | (813) 555-0138 | gloria.mensah@example.com | linkedin.com/in/gloriamensah",
+      "SKILLS AND CERTIFICATIONS",
+      "• Personal care: Bathing, dressing, toileting, transfers, mobility support",
+      "• Health support: Medication reminders, vital signs, dementia care, fall prevention",
+      "• Home: Meal planning and cooking, light housekeeping, errands, appointments",
+      "• Certifications: Home Health Aide (75 hours), CPR and First Aid, Florida Level 2 background check",
+      "EXPERIENCE",
+      "Seagrape Home Companions Tampa, FL",
+      "Personal Care Assistant Jan 2023 – Present",
+      "• Care for three to four clients a week in their homes, from four-hour visits to overnight shifts",
+      "• Help clients bathe, dress, eat and move safely around the home, using a gait belt and shower chair",
+      "• Give medication reminders and keep a daily care log that the agency nurse reviews each week",
+      "• Cared for one client with Alzheimer's for 18 months; her family asked the agency to keep me on",
+      "every schedule change",
+      "Coquina Grove Assisted Living Brandon, FL",
+      "Direct Care Worker May 2021 – Dec 2022",
+      "• Helped 14 residents a shift with morning and evening routines, meals and activities",
+      "• Reported changes in residents' eating, mood or mobility to the wellness nurse the same day",
+      "• Led a weekly chair exercise group that grew from 5 to 15 residents",
+      "EDUCATION",
+      "Bayshore Allied Health School Tampa, FL",
+      "Home Health Aide Training Program Apr 2021",
+      "• Included 16 hours of supervised practical training"
+    ]
+  },
+  "c3Docx": {
+    "bullets": {
+      "expected": 12,
+      "actual": 12,
+      "ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "bulletGlyphProblems": [],
+    "structureProblems": [],
+    "text": {
+      "forbiddenChars": [],
+      "splitWords": [],
+      "notFoundInOrder": [],
+      "missingOccurrences": [],
+      "unexpectedText": "",
+      "ok": true
+    },
+    "ok": true
+  },
+  "c1Parser": {
+    "parser": "OpenResume @4f8255a",
+    "passed": 27,
+    "total": 27,
+    "items": [
+      {
+        "path": "profile.name",
+        "expected": "Gloria Mensah",
+        "actual": "Gloria Mensah",
+        "ok": true
+      },
+      {
+        "path": "profile.email",
+        "expected": "gloria.mensah@example.com",
+        "actual": "gloria.mensah@example.com",
+        "ok": true
+      },
+      {
+        "path": "profile.phone",
+        "expected": "(813) 555-0138",
+        "actual": "(813) 555-0138",
+        "ok": true
+      },
+      {
+        "path": "profile.location",
+        "expected": "Tampa, FL",
+        "actual": "Tampa, FL",
+        "ok": true
+      },
+      {
+        "path": "profile.url",
+        "expected": "linkedin.com/in/gloriamensah",
+        "actual": "linkedin.com/in/gloriamensah",
+        "ok": true
+      },
+      {
+        "path": "profile.summary",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].company",
+        "expected": "Seagrape Home Companions",
+        "actual": "Seagrape Home Companions",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].jobTitle",
+        "expected": "Personal Care Assistant",
+        "actual": "Personal Care Assistant",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].date",
+        "expected": "Jan 2023 – Present",
+        "actual": "Jan 2023 – Present",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[0]",
+        "expected": "Care for three to four clients a week in their homes, from four-hour visits to overnight shifts",
+        "actual": "Care for three to four clients a week in their homes, from four-hour visits to overnight shifts",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[1]",
+        "expected": "Help clients bathe, dress, eat and move safely around the home, using a gait belt and shower chair",
+        "actual": "Help clients bathe, dress, eat and move safely around the home, using a gait belt and shower chair",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[2]",
+        "expected": "Give medication reminders and keep a daily care log that the agency nurse reviews each week",
+        "actual": "Give medication reminders and keep a daily care log that the agency nurse reviews each week",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[3]",
+        "expected": "Cared for one client with Alzheimer's for 18 months; her family asked the agency to keep me on every schedule change",
+        "actual": "Cared for one client with Alzheimer's for 18 months; her family asked the agency to keep me on every schedule change",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].company",
+        "expected": "Coquina Grove Assisted Living",
+        "actual": "Coquina Grove Assisted Living",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].jobTitle",
+        "expected": "Direct Care Worker",
+        "actual": "Direct Care Worker",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].date",
+        "expected": "May 2021 – Dec 2022",
+        "actual": "May 2021 – Dec 2022",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[0]",
+        "expected": "Helped 14 residents a shift with morning and evening routines, meals and activities",
+        "actual": "Helped 14 residents a shift with morning and evening routines, meals and activities",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[1]",
+        "expected": "Reported changes in residents' eating, mood or mobility to the wellness nurse the same day",
+        "actual": "Reported changes in residents' eating, mood or mobility to the wellness nurse the same day",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[2]",
+        "expected": "Led a weekly chair exercise group that grew from 5 to 15 residents",
+        "actual": "Led a weekly chair exercise group that grew from 5 to 15 residents",
+        "ok": true
+      },
+      {
+        "path": "educations[0].school",
+        "expected": "Bayshore Allied Health School",
+        "actual": "Bayshore Allied Health School",
+        "ok": true
+      },
+      {
+        "path": "educations[0].date",
+        "expected": "Apr 2021",
+        "actual": "Apr 2021",
+        "ok": true
+      },
+      {
+        "path": "educations[0].gpa",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions[0]",
+        "expected": "Included 16 hours of supervised practical training",
+        "actual": "Included 16 hours of supervised practical training",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[0]",
+        "expected": "Personal care: Bathing, dressing, toileting, transfers, mobility support",
+        "actual": "Personal care: Bathing, dressing, toileting, transfers, mobility support",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[1]",
+        "expected": "Health support: Medication reminders, vital signs, dementia care, fall prevention",
+        "actual": "Health support: Medication reminders, vital signs, dementia care, fall prevention",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[2]",
+        "expected": "Home: Meal planning and cooking, light housekeeping, errands, appointments",
+        "actual": "Home: Meal planning and cooking, light housekeeping, errands, appointments",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[3]",
+        "expected": "Certifications: Home Health Aide (75 hours), CPR and First Aid, Florida Level 2 background check",
+        "actual": "Certifications: Home Health Aide (75 hours), CPR and First Aid, Florida Level 2 background check",
+        "ok": true
+      }
+    ],
+    "structural": [
+      {
+        "path": "workExperiences (count)",
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "educations (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "projects (count)",
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "skills.featuredSkills (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      },
+      {
+        "path": "custom (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      }
+    ],
+    "outOfScope": [
+      {
+        "path": "workExperiences[0].location",
+        "value": "Tampa, FL",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[1].location",
+        "value": "Brandon, FL",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].location",
+        "value": "Tampa, FL",
+        "reason": "no location field for schools",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].degree",
+        "value": "Home Health Aide Training Program",
+        "reason": "not in the parser's degree list",
+        "foundInText": true
+      }
+    ],
+    "parserLines": [
+      "Gloria Mensah",
+      "Tampa, FL | (813) 555-0138 | gloria.mensah@example.com | linkedin.com/in/gloriamensah",
+      "SKILLS AND CERTIFICATIONS",
+      "• Personal care: Bathing, dressing, toileting, transfers, mobility support",
+      "• Health support: Medication reminders, vital signs, dementia care, fall prevention",
+      "• Home: Meal planning and cooking, light housekeeping, errands, appointments",
+      "• Certifications: Home Health Aide (75 hours), CPR and First Aid, Florida Level 2 background check",
+      "EXPERIENCE",
+      "Seagrape Home Companions ‖ Tampa, FL",
+      "Personal Care Assistant ‖ Jan 2023 – Present",
+      "• Care for three to four clients a week in their homes, from four-hour visits to overnight shifts",
+      "• Help clients bathe, dress, eat and move safely around the home, using a gait belt and shower chair",
+      "• Give medication reminders and keep a daily care log that the agency nurse reviews each week",
+      "• Cared for one client with Alzheimer's for 18 months; her family asked the agency to keep me on",
+      "every schedule change",
+      "Coquina Grove Assisted Living ‖ Brandon, FL",
+      "Direct Care Worker ‖ May 2021 – Dec 2022",
+      "• Helped 14 residents a shift with morning and evening routines, meals and activities",
+      "• Reported changes in residents' eating, mood or mobility to the wellness nurse the same day",
+      "• Led a weekly chair exercise group that grew from 5 to 15 residents",
+      "EDUCATION",
+      "Bayshore Allied Health School ‖ Tampa, FL",
+      "Home Health Aide Training Program ‖ Apr 2021",
+      "• Included 16 hours of supervised practical training"
+    ]
+  },
+  "pass": true
+}

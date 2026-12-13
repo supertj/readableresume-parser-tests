@@ -1,0 +1,151 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Gloria Mensah",
+      "email": "gloria.mensah@example.com",
+      "phone": "(813) 555-0138",
+      "location": "Tampa, FL",
+      "url": "linkedin.com/in/gloriamensah",
+      "summary": ""
+    },
+    "workExperiences": [
+      {
+        "company": "Seagrape Home Companions",
+        "jobTitle": "Personal Care Assistant",
+        "date": "Jan 2023 – Present",
+        "descriptions": [
+          "Care for three to four clients a week in their homes, from four-hour visits to overnight shifts",
+          "Help clients bathe, dress, eat and move safely around the home, using a gait belt and shower chair",
+          "Give medication reminders and keep a daily care log that the agency nurse reviews each week",
+          "Cared for one client with Alzheimer's for 18 months; her family asked the agency to keep me on every schedule change"
+        ]
+      },
+      {
+        "company": "Coquina Grove Assisted Living",
+        "jobTitle": "Direct Care Worker",
+        "date": "May 2021 – Dec 2022",
+        "descriptions": [
+          "Helped 14 residents a shift with morning and evening routines, meals and activities",
+          "Reported changes in residents' eating, mood or mobility to the wellness nurse the same day",
+          "Led a weekly chair exercise group that grew from 5 to 15 residents"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "Bayshore Allied Health School",
+        "date": "Apr 2021",
+        "gpa": "",
+        "descriptions": [
+          "Included 16 hours of supervised practical training"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Personal care: Bathing, dressing, toileting, transfers, mobility support",
+        "Health support: Medication reminders, vital signs, dementia care, fall prevention",
+        "Home: Meal planning and cooking, light housekeeping, errands, appointments",
+        "Certifications: Home Health Aide (75 hours), CPR and First Aid, Florida Level 2 background check"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "Tampa, FL",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Brandon, FL",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "Tampa, FL",
+      "reason": "no location field for schools"
+    },
+    {
+      "path": "educations[0].degree",
+      "value": "Home Health Aide Training Program",
+      "reason": "not in the parser's degree list"
+    }
+  ],
+  "textSequence": [
+    "Gloria Mensah",
+    "Tampa, FL",
+    "(813) 555-0138",
+    "gloria.mensah@example.com",
+    "linkedin.com/in/gloriamensah",
+    "SKILLS AND CERTIFICATIONS",
+    "Personal care: Bathing, dressing, toileting, transfers, mobility support",
+    "Health support: Medication reminders, vital signs, dementia care, fall prevention",
+    "Home: Meal planning and cooking, light housekeeping, errands, appointments",
+    "Certifications: Home Health Aide (75 hours), CPR and First Aid, Florida Level 2 background check",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Seagrape Home Companions",
+        "Personal Care Assistant",
+        "Jan 2023 – Present",
+        "Tampa, FL"
+      ]
+    },
+    "Care for three to four clients a week in their homes, from four-hour visits to overnight shifts",
+    "Help clients bathe, dress, eat and move safely around the home, using a gait belt and shower chair",
+    "Give medication reminders and keep a daily care log that the agency nurse reviews each week",
+    "Cared for one client with Alzheimer's for 18 months; her family asked the agency to keep me on every schedule change",
+    {
+      "anyOrder": [
+        "Coquina Grove Assisted Living",
+        "Direct Care Worker",
+        "May 2021 – Dec 2022",
+        "Brandon, FL"
+      ]
+    },
+    "Helped 14 residents a shift with morning and evening routines, meals and activities",
+    "Reported changes in residents' eating, mood or mobility to the wellness nurse the same day",
+    "Led a weekly chair exercise group that grew from 5 to 15 residents",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "Bayshore Allied Health School",
+        "Tampa, FL",
+        "Home Health Aide Training Program",
+        "Apr 2021"
+      ]
+    },
+    "Included 16 hours of supervised practical training"
+  ],
+  "template": "example-caregiver",
+  "doc": "resume",
+  "font": "Verdana",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Personal care: Bathing, dressing, toileting, transfers, mobility support",
+    "Health support: Medication reminders, vital signs, dementia care, fall prevention",
+    "Home: Meal planning and cooking, light housekeeping, errands, appointments",
+    "Certifications: Home Health Aide (75 hours), CPR and First Aid, Florida Level 2 background check",
+    "Care for three to four clients a week in their homes, from four-hour visits to overnight shifts",
+    "Help clients bathe, dress, eat and move safely around the home, using a gait belt and shower chair",
+    "Give medication reminders and keep a daily care log that the agency nurse reviews each week",
+    "Cared for one client with Alzheimer's for 18 months; her family asked the agency to keep me on every schedule change",
+    "Helped 14 residents a shift with morning and evening routines, meals and activities",
+    "Reported changes in residents' eating, mood or mobility to the wellness nurse the same day",
+    "Led a weekly chair exercise group that grew from 5 to 15 residents",
+    "Included 16 hours of supervised practical training"
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "file": "example-cna-resume-letter",
+  "template": "example-cna",
+  "doc": "resume",
+  "paper": "letter",
+  "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
+  "source": "https://docs.google.com/document/d/1JtpnISaenCRG05QvRG4ytQ-X-CLV-Ydw1DAAnpCUfb4/export?format=pdf",
+  "pdfSha256": "8009c8261ec27eff63c3a96a1d4aece50894df531d9bb4e2ce880fa7a978f925",
+  "docxSha256": "176ba4b5c71f2dd6192e87cbbe33e568d35de7b0ca5ef4e7df161688f1b84c35",
+  "runAt": "2026-12-13T19:37:50+00:00",
+  "tools": {
+    "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "pdfjsDist": "3.7.107",
+    "node": "v26.3.0",
+    "pdfminerSix": "20260107",
+    "pythonDocx": "1.2.0"
+  },
+  "pages": {
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  "pageFill": 0.693,
+  "fonts": {
+    "expected": "Arial",
+    "found": [
+      "Arial-BoldMT",
+      "Arial-ItalicMT",
+      "ArialMT"
+    ],
+    "unexpected": [],
+    "whitespaceFonts": {
+      "Arial-BoldMT": 24,
+      "ArialMT": 239,
+      "Arial-ItalicMT": 11
+    },
+    "notEmbedded": [],
+    "ok": true
+  },
+  "c2Text": {
+    "forbiddenChars": [],
+    "splitWords": [],
+    "notFoundInOrder": [],
+    "missingOccurrences": [],
+    "unexpectedText": "",
+    "ok": true,
+    "firstLines": [
+      "Rosa Delgado",
+      "Sacramento, CA | (916) 555-0182 | rosa.delgado@example.com | linkedin.com/in/rosadelgadocna",
+      "SUMMARY",
+      "Certified nursing assistant with four years of hands-on patient care in a skilled nursing facility and a hospital.",
+      "California CNA certificate, BLS and bilingual in English and Spanish.",
+      "EXPERIENCE",
+      "Calder Oaks Medical Center Sacramento, CA",
+      "Certified Nursing Assistant Jun 2024 – Present",
+      "• Care for 8 to 10 patients a shift on a 30-bed medical-surgical unit, working with two to three RNs",
+      "• Take and chart vital signs, weights, and intake and output in Epic every four hours",
+      "• Turn and reposition high-risk patients every two hours; the unit had no new pressure injuries in my last six",
+      "months",
+      "• Help patients walk after surgery and use gait belts and lifts for safe transfers",
+      "Brindlewood Care Center Elk Grove, CA",
+      "Certified Nursing Assistant Mar 2022 – May 2024",
+      "• Helped 12 long-term residents a shift with bathing, dressing, meals and toileting",
+      "• Spotted a resident's sudden confusion and reported it to the charge nurse, who found a urinary tract infection",
+      "early",
+      "• Trained five new CNAs on the facility's lift equipment and daily care routines",
+      "Marrowstone Senior Living Roseville, CA",
+      "Dietary Assistant Aug 2020 – Feb 2022",
+      "• Prepared and delivered about 90 meal trays a day, checking each one against diet orders and allergies",
+      "EDUCATION",
+      "Delta Crest Health Careers Institute Sacramento, CA",
+      "Nurse Assistant Training Program (160 hours) Feb 2022",
+      "• Supervised clinical training in a skilled nursing facility",
+      "CERTIFICATIONS AND SKILLS",
+      "Certifications: California Certified Nurse Assistant, BLS (American Heart Association)",
+      "Patient care: Vital signs, intake and output, transfers, fall prevention, catheter care",
+      "Systems: Epic, PointClickCare"
+    ]
+  },
+  "c3Docx": {
+    "bullets": {
+      "expected": 9,
+      "actual": 9,
+      "ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "bulletGlyphProblems": [],
+    "structureProblems": [],
+    "text": {
+      "forbiddenChars": [],
+      "splitWords": [],
+      "notFoundInOrder": [],
+      "missingOccurrences": [],
+      "unexpectedText": "",
+      "ok": true
+    },
+    "ok": true
+  },
+  "c1Parser": {
+    "parser": "OpenResume @4f8255a",
+    "passed": 31,
+    "total": 31,
+    "items": [
+      {
+        "path": "profile.name",
+        "expected": "Rosa Delgado",
+        "actual": "Rosa Delgado",
+        "ok": true
+      },
+      {
+        "path": "profile.email",
+        "expected": "rosa.delgado@example.com",
+        "actual": "rosa.delgado@example.com",
+        "ok": true
+      },
+      {
+        "path": "profile.phone",
+        "expected": "(916) 555-0182",
+        "actual": "(916) 555-0182",
+        "ok": true
+      },
+      {
+        "path": "profile.location",
+        "expected": "Sacramento, CA",
+        "actual": "Sacramento, CA",
+        "ok": true
+      },
+      {
+        "path": "profile.url",
+        "expected": "linkedin.com/in/rosadelgadocna",
+        "actual": "linkedin.com/in/rosadelgadocna",
+        "ok": true
+      },
+      {
+        "path": "profile.summary",
+        "expected": "Certified nursing assistant with four years of hands-on patient care in a skilled nursing facility and a hospital. California CNA certificate, BLS and bilingual in English and Spanish.",
+        "actual": "Certified nursing assistant with four years of hands-on patient care in a skilled nursing facility and a hospital. California CNA certificate, BLS and bilingual in English and Spanish.",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].company",
+        "expected": "Calder Oaks Medical Center",
+        "actual": "Calder Oaks Medical Center",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].jobTitle",
+        "expected": "Certified Nursing Assistant",
+        "actual": "Certified Nursing Assistant",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].date",
+        "expected": "Jun 2024 – Present",
+        "actual": "Jun 2024 – Present",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[0]",
+        "expected": "Care for 8 to 10 patients a shift on a 30-bed medical-surgical unit, working with two to three RNs",
+        "actual": "Care for 8 to 10 patients a shift on a 30-bed medical-surgical unit, working with two to three RNs",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[1]",
+        "expected": "Take and chart vital signs, weights, and intake and output in Epic every four hours",
+        "actual": "Take and chart vital signs, weights, and intake and output in Epic every four hours",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[2]",
+        "expected": "Turn and reposition high-risk patients every two hours; the unit had no new pressure injuries in my last six months",
+        "actual": "Turn and reposition high-risk patients every two hours; the unit had no new pressure injuries in my last six months",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[3]",
+        "expected": "Help patients walk after surgery and use gait belts and lifts for safe transfers",
+        "actual": "Help patients walk after surgery and use gait belts and lifts for safe transfers",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].company",
+        "expected": "Brindlewood Care Center",
+        "actual": "Brindlewood Care Center",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].jobTitle",
+        "expected": "Certified Nursing Assistant",
+        "actual": "Certified Nursing Assistant",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].date",
+        "expected": "Mar 2022 – May 2024",
+        "actual": "Mar 2022 – May 2024",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[0]",
+        "expected": "Helped 12 long-term residents a shift with bathing, dressing, meals and toileting",
+        "actual": "Helped 12 long-term residents a shift with bathing, dressing, meals and toileting",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[1]",
+        "expected": "Spotted a resident's sudden confusion and reported it to the charge nurse, who found a urinary tract infection early",
+        "actual": "Spotted a resident's sudden confusion and reported it to the charge nurse, who found a urinary tract infection early",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[2]",
+        "expected": "Trained five new CNAs on the facility's lift equipment and daily care routines",
+        "actual": "Trained five new CNAs on the facility's lift equipment and daily care routines",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].company",
+        "expected": "Marrowstone Senior Living",
+        "actual": "Marrowstone Senior Living",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].jobTitle",
+        "expected": "Dietary Assistant",
+        "actual": "Dietary Assistant",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].date",
+        "expected": "Aug 2020 – Feb 2022",
+        "actual": "Aug 2020 – Feb 2022",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].descriptions[0]",
+        "expected": "Prepared and delivered about 90 meal trays a day, checking each one against diet orders and allergies",
+        "actual": "Prepared and delivered about 90 meal trays a day, checking each one against diet orders and allergies",
+        "ok": true
+      },
+      {
+        "path": "educations[0].school",
+        "expected": "Delta Crest Health Careers Institute",
+        "actual": "Delta Crest Health Careers Institute",
+        "ok": true
+      },
+      {
+        "path": "educations[0].date",
+        "expected": "Feb 2022",
+        "actual": "Feb 2022",
+        "ok": true
+      },
+      {
+        "path": "educations[0].gpa",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions[0]",
+        "expected": "Supervised clinical training in a skilled nursing facility",
+        "actual": "Supervised clinical training in a skilled nursing facility",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[0]",
+        "expected": "Certifications: California Certified Nurse Assistant, BLS (American Heart Association)",
+        "actual": "Certifications: California Certified Nurse Assistant, BLS (American Heart Association)",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[1]",
+        "expected": "Patient care: Vital signs, intake and output, transfers, fall prevention, catheter care",
+        "actual": "Patient care: Vital signs, intake and output, transfers, fall prevention, catheter care",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[2]",
+        "expected": "Systems: Epic, PointClickCare",
+        "actual": "Systems: Epic, PointClickCare",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[3]",
+        "expected": "Languages: English and Spanish (fluent)",
+        "actual": "Languages: English and Spanish (fluent)",
+        "ok": true
+      }
+    ],
+    "structural": [
+      {
+        "path": "workExperiences (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "projects (count)",
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "skills.featuredSkills (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      },
+      {
+        "path": "custom (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      }
+    ],
+    "outOfScope": [
+      {
+        "path": "workExperiences[0].location",
+        "value": "Sacramento, CA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[1].location",
+        "value": "Elk Grove, CA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[2].location",
+        "value": "Roseville, CA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].location",
+        "value": "Sacramento, CA",
+        "reason": "no location field for schools",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].degree",
+        "value": "Nurse Assistant Training Program (160 hours)",
+        "reason": "not in the parser's degree list",
+        "foundInText": true
+      }
+    ],
+    "parserLines": [
+      "Rosa Delgado",
+      "Sacramento, CA | (916) 555-0182 | rosa.delgado@example.com | linkedin.com/in/rosadelgadocna",
+      "SUMMARY",
+      "Certified nursing assistant with four years of hands-on patient care in a skilled nursing facility and a hospital.",
+      "California CNA certificate, BLS and bilingual in English and Spanish.",
+      "EXPERIENCE",
+      "Calder Oaks Medical Center ‖ Sacramento, CA",
+      "Certified Nursing Assistant ‖ Jun 2024 – Present",
+      "• ‖ Care for 8 to 10 patients a shift on a 30-bed medical-surgical unit, working with two to three RNs",
+      "• ‖ Take and chart vital signs, weights, and intake and output in Epic every four hours",
+      "• ‖ Turn and reposition high-risk patients every two hours; the unit had no new pressure injuries in my last six",
+      "months",
+      "• ‖ Help patients walk after surgery and use gait belts and lifts for safe transfers",
+      "Brindlewood Care Center ‖ Elk Grove, CA",
+      "Certified Nursing Assistant ‖ Mar 2022 – May 2024",
+      "• ‖ Helped 12 long-term residents a shift with bathing, dressing, meals and toileting",
+      "• ‖ Spotted a resident's sudden confusion and reported it to the charge nurse, who found a urinary tract infection",
+      "early",
+      "• ‖ Trained five new CNAs on the facility's lift equipment and daily care routines",
+      "Marrowstone Senior Living ‖ Roseville, CA",
+      "Dietary Assistant ‖ Aug 2020 – Feb 2022",
+      "• ‖ Prepared and delivered about 90 meal trays a day, checking each one against diet orders and allergies",
+      "EDUCATION",
+      "Delta Crest Health Careers Institute ‖ Sacramento, CA",
+      "Nurse Assistant Training Program (160 hours) ‖ Feb 2022",
+      "• ‖ Supervised clinical training in a skilled nursing facility",
+      "CERTIFICATIONS AND SKILLS",
+      "Certifications: California Certified Nurse Assistant, BLS (American Heart Association)",
+      "Patient care: Vital signs, intake and output, transfers, fall prevention, catheter care",
+      "Systems: Epic, PointClickCare",
+      "Languages: English and Spanish (fluent)"
+    ]
+  },
+  "pass": true
+}

@@ -1,0 +1,375 @@
+{
+  "file": "example-receptionist-resume-letter",
+  "template": "example-receptionist",
+  "doc": "resume",
+  "paper": "letter",
+  "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
+  "source": "https://docs.google.com/document/d/1DUJk5DYeLveEIJCOKGYWAt2YgBc41NFwohWMYI2dCDU/export?format=pdf",
+  "pdfSha256": "526f8721355254eba1838143ece503d3219a15cc85437e89066f0e0cb3e1c0de",
+  "docxSha256": "6d62b25f6aa4f849c443663690440e6d5d7c3ba47dfe8cf818f2ed409cc29c25",
+  "runAt": "2026-12-13T19:37:57+00:00",
+  "tools": {
+    "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "pdfjsDist": "3.7.107",
+    "node": "v26.3.0",
+    "pdfminerSix": "20260107",
+    "pythonDocx": "1.2.0"
+  },
+  "pages": {
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  "pageFill": 0.683,
+  "fonts": {
+    "expected": "Verdana",
+    "found": [
+      "Verdana",
+      "Verdana-Bold",
+      "Verdana-Italic"
+    ],
+    "unexpected": [],
+    "whitespaceFonts": {
+      "Verdana-Bold": 18,
+      "Verdana": 187,
+      "ArialMT": 14,
+      "Verdana-Italic": 14
+    },
+    "notEmbedded": [],
+    "ok": true
+  },
+  "c2Text": {
+    "forbiddenChars": [],
+    "splitWords": [],
+    "notFoundInOrder": [],
+    "missingOccurrences": [],
+    "unexpectedText": "",
+    "ok": true,
+    "firstLines": [
+      "Priya Nair",
+      "Richmond, VA | (804) 555-0147 | priya.nair@example.com | linkedin.com/in/priyanairfrontdesk",
+      "SUMMARY",
+      "Front desk receptionist with five years greeting visitors, answering multi-line phones and managing",
+      "schedules in dental and legal offices. Calm with a full waiting room and careful with patient records.",
+      "EXPERIENCE",
+      "Front Desk Coordinator Mar 2023 – Present",
+      "Westhaven Family Dental Richmond, VA",
+      "• Check in about 45 patients a day for four dentists and two hygienists and verify insurance",
+      "before each visit",
+      "• Answer a five-line phone system and book appointments in Dentrix, keeping the schedule at",
+      "about 95% full",
+      "• Started reminder texts and calls two days ahead; missed appointments fell from 11% to 6%",
+      "• Take copays and payments and balance the front desk drawer and card batch at close",
+      "Receptionist and Office Assistant Jun 2021 – Feb 2023",
+      "Ashby & Prell LLP Richmond, VA",
+      "• Greeted clients, routed about 80 calls a day to 12 attorneys and took detailed messages",
+      "• Booked conference rooms, ordered office supplies and sorted incoming mail and courier",
+      "deliveries",
+      "• Scanned and filed client documents in the firm's document system",
+      "EDUCATION",
+      "James Brandt Community College Glen Allen, VA",
+      "Associate of Applied Science, Administrative Support Technology May 2021",
+      "• Coursework: Medical Office Procedures, Business Communication, Microsoft Office",
+      "SKILLS",
+      "Front desk: Multi-line phones, scheduling, check-in, insurance verification, payments",
+      "Systems: Dentrix, Microsoft Outlook, Word, Excel, Google Calendar",
+      "Other: HIPAA-compliant records, typing 70 words per minute"
+    ]
+  },
+  "c3Docx": {
+    "bullets": {
+      "expected": 8,
+      "actual": 8,
+      "ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "bulletGlyphProblems": [],
+    "structureProblems": [],
+    "text": {
+      "forbiddenChars": [],
+      "splitWords": [],
+      "notFoundInOrder": [],
+      "missingOccurrences": [],
+      "unexpectedText": "",
+      "ok": true
+    },
+    "ok": true
+  },
+  "c1Parser": {
+    "parser": "OpenResume @4f8255a",
+    "passed": 27,
+    "total": 27,
+    "items": [
+      {
+        "path": "profile.name",
+        "expected": "Priya Nair",
+        "actual": "Priya Nair",
+        "ok": true
+      },
+      {
+        "path": "profile.email",
+        "expected": "priya.nair@example.com",
+        "actual": "priya.nair@example.com",
+        "ok": true
+      },
+      {
+        "path": "profile.phone",
+        "expected": "(804) 555-0147",
+        "actual": "(804) 555-0147",
+        "ok": true
+      },
+      {
+        "path": "profile.location",
+        "expected": "Richmond, VA",
+        "actual": "Richmond, VA",
+        "ok": true
+      },
+      {
+        "path": "profile.url",
+        "expected": "linkedin.com/in/priyanairfrontdesk",
+        "actual": "linkedin.com/in/priyanairfrontdesk",
+        "ok": true
+      },
+      {
+        "path": "profile.summary",
+        "expected": "Front desk receptionist with five years greeting visitors, answering multi-line phones and managing schedules in dental and legal offices. Calm with a full waiting room and careful with patient records.",
+        "actual": "Front desk receptionist with five years greeting visitors, answering multi-line phones and managing schedules in dental and legal offices. Calm with a full waiting room and careful with patient records.",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].company",
+        "expected": "Westhaven Family Dental",
+        "actual": "Westhaven Family Dental",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].jobTitle",
+        "expected": "Front Desk Coordinator",
+        "actual": "Front Desk Coordinator",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].date",
+        "expected": "Mar 2023 – Present",
+        "actual": "Mar 2023 – Present",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[0]",
+        "expected": "Check in about 45 patients a day for four dentists and two hygienists and verify insurance before each visit",
+        "actual": "Check in about 45 patients a day for four dentists and two hygienists and verify insurance before each visit",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[1]",
+        "expected": "Answer a five-line phone system and book appointments in Dentrix, keeping the schedule at about 95% full",
+        "actual": "Answer a five-line phone system and book appointments in Dentrix, keeping the schedule at about 95% full",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[2]",
+        "expected": "Started reminder texts and calls two days ahead; missed appointments fell from 11% to 6%",
+        "actual": "Started reminder texts and calls two days ahead; missed appointments fell from 11% to 6%",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[3]",
+        "expected": "Take copays and payments and balance the front desk drawer and card batch at close",
+        "actual": "Take copays and payments and balance the front desk drawer and card batch at close",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].company",
+        "expected": "Ashby & Prell LLP",
+        "actual": "Ashby & Prell LLP",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].jobTitle",
+        "expected": "Receptionist and Office Assistant",
+        "actual": "Receptionist and Office Assistant",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].date",
+        "expected": "Jun 2021 – Feb 2023",
+        "actual": "Jun 2021 – Feb 2023",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[0]",
+        "expected": "Greeted clients, routed about 80 calls a day to 12 attorneys and took detailed messages",
+        "actual": "Greeted clients, routed about 80 calls a day to 12 attorneys and took detailed messages",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[1]",
+        "expected": "Booked conference rooms, ordered office supplies and sorted incoming mail and courier deliveries",
+        "actual": "Booked conference rooms, ordered office supplies and sorted incoming mail and courier deliveries",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[2]",
+        "expected": "Scanned and filed client documents in the firm's document system",
+        "actual": "Scanned and filed client documents in the firm's document system",
+        "ok": true
+      },
+      {
+        "path": "educations[0].school",
+        "expected": "James Brandt Community College",
+        "actual": "James Brandt Community College",
+        "ok": true
+      },
+      {
+        "path": "educations[0].degree",
+        "expected": "Associate of Applied Science, Administrative Support Technology",
+        "actual": "Associate of Applied Science, Administrative Support Technology",
+        "ok": true
+      },
+      {
+        "path": "educations[0].date",
+        "expected": "May 2021",
+        "actual": "May 2021",
+        "ok": true
+      },
+      {
+        "path": "educations[0].gpa",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions[0]",
+        "expected": "Coursework: Medical Office Procedures, Business Communication, Microsoft Office",
+        "actual": "Coursework: Medical Office Procedures, Business Communication, Microsoft Office",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[0]",
+        "expected": "Front desk: Multi-line phones, scheduling, check-in, insurance verification, payments",
+        "actual": "Front desk: Multi-line phones, scheduling, check-in, insurance verification, payments",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[1]",
+        "expected": "Systems: Dentrix, Microsoft Outlook, Word, Excel, Google Calendar",
+        "actual": "Systems: Dentrix, Microsoft Outlook, Word, Excel, Google Calendar",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[2]",
+        "expected": "Other: HIPAA-compliant records, typing 70 words per minute",
+        "actual": "Other: HIPAA-compliant records, typing 70 words per minute",
+        "ok": true
+      }
+    ],
+    "structural": [
+      {
+        "path": "workExperiences (count)",
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "educations (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "projects (count)",
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "skills.featuredSkills (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      },
+      {
+        "path": "custom (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      }
+    ],
+    "outOfScope": [
+      {
+        "path": "workExperiences[0].location",
+        "value": "Richmond, VA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[1].location",
+        "value": "Richmond, VA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].location",
+        "value": "Glen Allen, VA",
+        "reason": "no location field for schools",
+        "foundInText": true
+      }
+    ],
+    "parserLines": [
+      "Priya Nair",
+      "Richmond, VA | (804) 555-0147 | priya.nair@example.com | linkedin.com/in/priyanairfrontdesk",
+      "SUMMARY",
+      "Front desk receptionist with five years greeting visitors, answering multi-line phones and managing",
+      "schedules in dental and legal offices. Calm with a full waiting room and careful with patient records.",
+      "EXPERIENCE",
+      "Front Desk Coordinator ‖ Mar 2023 – Present",
+      "Westhaven Family Dental ‖ Richmond, VA",
+      "• Check in about 45 patients a day for four dentists and two hygienists and verify insurance",
+      "before each visit",
+      "• Answer a five-line phone system and book appointments in Dentrix, keeping the schedule at",
+      "about 95% full",
+      "• Started reminder texts and calls two days ahead; missed appointments fell from 11% to 6%",
+      "• Take copays and payments and balance the front desk drawer and card batch at close",
+      "Receptionist and Office Assistant ‖ Jun 2021 – Feb 2023",
+      "Ashby & Prell LLP ‖ Richmond, VA",
+      "• Greeted clients, routed about 80 calls a day to 12 attorneys and took detailed messages",
+      "• Booked conference rooms, ordered office supplies and sorted incoming mail and courier",
+      "deliveries",
+      "• Scanned and filed client documents in the firm's document system",
+      "EDUCATION",
+      "James Brandt Community College ‖ Glen Allen, VA",
+      "Associate of Applied Science, Administrative Support Technology ‖ May 2021",
+      "• Coursework: Medical Office Procedures, Business Communication, Microsoft Office",
+      "SKILLS",
+      "Front desk: Multi-line phones, scheduling, check-in, insurance verification, payments",
+      "Systems: Dentrix, Microsoft Outlook, Word, Excel, Google Calendar",
+      "Other: HIPAA-compliant records, typing 70 words per minute"
+    ]
+  },
+  "pass": true
+}

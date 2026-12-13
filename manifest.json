@@ -304,6 +304,38 @@
       "title": "Architecture Resume Example – US Letter – ReadableResume",
       "backupDocId": "1wZ7ySzGbb1KTAQ5TRw1rpWGwlE-vU5glGKlRN69LEvw"
     },
+    "example-barista-resume-letter": {
+      "docId": "1nfVgutC63wTu8n_Bl9iaU1L0iYK0BETKHv-CXnuupYk",
+      "template": "example-barista",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "Barista Resume Example – US Letter – ReadableResume",
+      "backupDocId": "1hla3cEe8lFImFtIQTMKCH-TlUG-A9KGMsFDD22OzVbY"
+    },
+    "example-caregiver-resume-letter": {
+      "docId": "1VWD-ITZoA_yyGySarx2shcf2svFtM8HPfZusoUzsDi0",
+      "template": "example-caregiver",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "Caregiver Resume Example – US Letter – ReadableResume",
+      "backupDocId": "1JxT29K1p8EGtCPLbT30o0UeKB-xobJQGrvtOO2ncUN8"
+    },
+    "example-cashier-resume-letter": {
+      "docId": "1rk3Ow-NWc9wckQHGBmXKuKN-ZnD3eWclg4ml9-9HtI0",
+      "template": "example-cashier",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "Cashier Resume Example – US Letter – ReadableResume",
+      "backupDocId": "1k4aLglXNgksLI_yvUMivM78cKp-d_lw3bXPmWs8fnYA"
+    },
+    "example-cna-resume-letter": {
+      "docId": "1JtpnISaenCRG05QvRG4ytQ-X-CLV-Ydw1DAAnpCUfb4",
+      "template": "example-cna",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "CNA Resume Example – US Letter – ReadableResume",
+      "backupDocId": "1mprHFcWhrHg_ZPyJdsqd4BJRnQh14G14yXU_d2malwQ"
+    },
     "example-computer-science-resume-letter": {
       "docId": "1QiB_R5AQXbCHqpASCVZlkSVG9iBQ_gtKCsVpoMtX-mc",
       "template": "example-computer-science",
@@ -319,6 +351,22 @@
       "paper": "letter",
       "title": "Consulting Resume Example – US Letter – ReadableResume",
       "backupDocId": "17ySuFuKmzxFPe099b7WUeln6V9oau1tiOBydEFhRChA"
+    },
+    "example-cook-resume-letter": {
+      "docId": "10pPU2xIJhBkbXiF_WxDkHvxWiSEXUZY5U-DI9r6D5BI",
+      "template": "example-cook",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "Cook Resume Example – US Letter – ReadableResume",
+      "backupDocId": "19ihLQrGB8OO-LgLdSAg5Ea0pWtHtRPwgRvZOMLHew7c"
+    },
+    "example-customer-service-resume-letter": {
+      "docId": "1IFCia7R3cSfmkXVuJ6b5c3BspmLhlD5WuomZqjetsWY",
+      "template": "example-customer-service",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "Customer Service Resume Example – US Letter – ReadableResume",
+      "backupDocId": "1reMPj14Qyhf_kmPZS9_A-__0LsRe0U1X3A-q0l4Md5o"
     },
     "example-data-analyst-resume-letter": {
       "docId": "1ZFg5sgoHwJCHlORx3sABsx3Od27NQeF71A9iWjES2MA",
@@ -351,6 +399,14 @@
       "paper": "letter",
       "title": "Graphic Designer Resume Example – US Letter – ReadableResume",
       "backupDocId": "1j7YQ1K6f17LNAjxt3C-F5RcuIvZgtcSDb244yM4KmOg"
+    },
+    "example-housekeeping-resume-letter": {
+      "docId": "1o4QknAbj3p2hMi3Vyt96BGqYPErzPohDLvHWX8HvzoM",
+      "template": "example-housekeeping",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "Housekeeping Resume Example – US Letter – ReadableResume",
+      "backupDocId": "1pG38FoFV03qswExA3-YxwKBUO5ALE31Po-QOQnW6W_w"
     },
     "example-hr-resume-letter": {
       "docId": "11r0j_TjQ2EwSeIXx7DGP8fV7l2uwHRZ48XuOHRXO8LE",
@@ -423,6 +479,14 @@
       "paper": "letter",
       "title": "Project Manager Resume Example – US Letter – ReadableResume",
       "backupDocId": "1c0b1zhZtrGy7cOWSjJQcA7tRdN-FgmW6x9LsZcgpZ-s"
+    },
+    "example-receptionist-resume-letter": {
+      "docId": "1DUJk5DYeLveEIJCOKGYWAt2YgBc41NFwohWMYI2dCDU",
+      "template": "example-receptionist",
+      "doc": "resume",
+      "paper": "letter",
+      "title": "Receptionist Resume Example – US Letter – ReadableResume",
+      "backupDocId": "16LUOBVwXH31gJjob565yTfZpdJcF3QfVD8JbDGJU_Xs"
     },
     "example-retail-resume-letter": {
       "docId": "1w50cDrYtswZH32QPt3uqNdCJLFn6_cAgD8i9QKKh0g0",

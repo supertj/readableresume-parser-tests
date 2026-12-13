@@ -227,6 +227,30 @@
     "pages": 1,
     "fill": 0.61
   },
+  "example-barista-resume-letter": {
+    "pass": true,
+    "c1": "28/28",
+    "pages": 1,
+    "fill": 0.658
+  },
+  "example-caregiver-resume-letter": {
+    "pass": true,
+    "c1": "27/27",
+    "pages": 1,
+    "fill": 0.534
+  },
+  "example-cashier-resume-letter": {
+    "pass": true,
+    "c1": "29/29",
+    "pages": 1,
+    "fill": 0.65
+  },
+  "example-cna-resume-letter": {
+    "pass": true,
+    "c1": "31/31",
+    "pages": 1,
+    "fill": 0.693
+  },
   "example-computer-science-resume-letter": {
     "pass": true,
     "c1": "36/36",
@@ -238,6 +262,18 @@
     "c1": "31/31",
     "pages": 1,
     "fill": 0.634
+  },
+  "example-cook-resume-letter": {
+    "pass": true,
+    "c1": "31/31",
+    "pages": 1,
+    "fill": 0.692
+  },
+  "example-customer-service-resume-letter": {
+    "pass": true,
+    "c1": "31/31",
+    "pages": 1,
+    "fill": 0.692
   },
   "example-data-analyst-resume-letter": {
     "pass": true,
@@ -262,6 +298,12 @@
     "c1": "28/28",
     "pages": 1,
     "fill": 0.672
+  },
+  "example-housekeeping-resume-letter": {
+    "pass": true,
+    "c1": "27/27",
+    "pages": 1,
+    "fill": 0.554
   },
   "example-hr-resume-letter": {
     "pass": true,
@@ -316,6 +358,12 @@
     "c1": "31/31",
     "pages": 1,
     "fill": 0.597
+  },
+  "example-receptionist-resume-letter": {
+    "pass": true,
+    "c1": "27/27",
+    "pages": 1,
+    "fill": 0.683
   },
   "example-retail-resume-letter": {
     "pass": true,

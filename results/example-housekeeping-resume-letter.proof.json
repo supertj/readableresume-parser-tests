@@ -1,0 +1,375 @@
+{
+  "file": "example-housekeeping-resume-letter",
+  "template": "example-housekeeping",
+  "doc": "resume",
+  "paper": "letter",
+  "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
+  "source": "https://docs.google.com/document/d/1o4QknAbj3p2hMi3Vyt96BGqYPErzPohDLvHWX8HvzoM/export?format=pdf",
+  "pdfSha256": "e5069b1c2aa3af60b5e48b0a6182e93594d172c3da1ee11a638e09b6861579e0",
+  "docxSha256": "0e6bca61ced7ccc77ea90a8c671c81561903cff2470439fd5436276c50daa749",
+  "runAt": "2026-12-13T19:37:53+00:00",
+  "tools": {
+    "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "pdfjsDist": "3.7.107",
+    "node": "v26.3.0",
+    "pdfminerSix": "20260107",
+    "pythonDocx": "1.2.0"
+  },
+  "pages": {
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  "pageFill": 0.554,
+  "fonts": {
+    "expected": "Verdana",
+    "found": [
+      "Verdana",
+      "Verdana-Bold",
+      "Verdana-Italic"
+    ],
+    "unexpected": [],
+    "whitespaceFonts": {
+      "Verdana-Bold": 17,
+      "Verdana": 166,
+      "ArialMT": 18,
+      "Verdana-Italic": 5
+    },
+    "notEmbedded": [],
+    "ok": true
+  },
+  "c2Text": {
+    "forbiddenChars": [],
+    "splitWords": [],
+    "notFoundInOrder": [],
+    "missingOccurrences": [],
+    "unexpectedText": "",
+    "ok": true,
+    "firstLines": [
+      "Lucia Morales",
+      "Las Vegas, NV | (702) 555-0191 | lucia.morales@example.com | linkedin.com/in/luciamorales",
+      "SKILLS",
+      "• Cleaning: Guest rooms, suites, public areas, deep cleaning, laundry",
+      "• Safety: Chemical safety, bloodborne pathogens, lost and found procedures",
+      "• Systems: Room status apps, HotSOS, two-way radio",
+      "• Languages: Spanish and English (fluent)",
+      "EXPERIENCE",
+      "Silver Mesa Resort and Casino Las Vegas, NV",
+      "Housekeeping Lead Feb 2023 – Present",
+      "• Clean 14 to 16 rooms and suites a shift and inspect rooms for four newer housekeepers",
+      "• Scored 96% or higher on every monthly room inspection in 2025",
+      "• Trained 12 new housekeepers on our cleaning order, linen standards and chemical safety",
+      "• Update room status in HotSOS as I go, so the front desk can release rooms to waiting guests",
+      "sooner",
+      "Juniper Flats Inn & Suites Henderson, NV",
+      "Housekeeping Associate Mar 2020 – Jan 2023",
+      "• Cleaned and restocked about 15 rooms a shift, including bathrooms, linens and amenities",
+      "• Deep cleaned carpets, curtains and furniture in vacant rooms during slow seasons",
+      "• Turned in lost items following the hotel's log procedure, including a guest's passport the day before",
+      "her flight",
+      "EDUCATION",
+      "Red Cliff Valley High School Las Vegas, NV",
+      "High School Diploma May 2019",
+      "• Completed a hospitality and tourism course"
+    ]
+  },
+  "c3Docx": {
+    "bullets": {
+      "expected": 12,
+      "actual": 12,
+      "ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "bulletGlyphProblems": [],
+    "structureProblems": [],
+    "text": {
+      "forbiddenChars": [],
+      "splitWords": [],
+      "notFoundInOrder": [],
+      "missingOccurrences": [],
+      "unexpectedText": "",
+      "ok": true
+    },
+    "ok": true
+  },
+  "c1Parser": {
+    "parser": "OpenResume @4f8255a",
+    "passed": 27,
+    "total": 27,
+    "items": [
+      {
+        "path": "profile.name",
+        "expected": "Lucia Morales",
+        "actual": "Lucia Morales",
+        "ok": true
+      },
+      {
+        "path": "profile.email",
+        "expected": "lucia.morales@example.com",
+        "actual": "lucia.morales@example.com",
+        "ok": true
+      },
+      {
+        "path": "profile.phone",
+        "expected": "(702) 555-0191",
+        "actual": "(702) 555-0191",
+        "ok": true
+      },
+      {
+        "path": "profile.location",
+        "expected": "Las Vegas, NV",
+        "actual": "Las Vegas, NV",
+        "ok": true
+      },
+      {
+        "path": "profile.url",
+        "expected": "linkedin.com/in/luciamorales",
+        "actual": "linkedin.com/in/luciamorales",
+        "ok": true
+      },
+      {
+        "path": "profile.summary",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].company",
+        "expected": "Silver Mesa Resort and Casino",
+        "actual": "Silver Mesa Resort and Casino",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].jobTitle",
+        "expected": "Housekeeping Lead",
+        "actual": "Housekeeping Lead",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].date",
+        "expected": "Feb 2023 – Present",
+        "actual": "Feb 2023 – Present",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[0]",
+        "expected": "Clean 14 to 16 rooms and suites a shift and inspect rooms for four newer housekeepers",
+        "actual": "Clean 14 to 16 rooms and suites a shift and inspect rooms for four newer housekeepers",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[1]",
+        "expected": "Scored 96% or higher on every monthly room inspection in 2025",
+        "actual": "Scored 96% or higher on every monthly room inspection in 2025",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[2]",
+        "expected": "Trained 12 new housekeepers on our cleaning order, linen standards and chemical safety",
+        "actual": "Trained 12 new housekeepers on our cleaning order, linen standards and chemical safety",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[3]",
+        "expected": "Update room status in HotSOS as I go, so the front desk can release rooms to waiting guests sooner",
+        "actual": "Update room status in HotSOS as I go, so the front desk can release rooms to waiting guests sooner",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].company",
+        "expected": "Juniper Flats Inn & Suites",
+        "actual": "Juniper Flats Inn & Suites",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].jobTitle",
+        "expected": "Housekeeping Associate",
+        "actual": "Housekeeping Associate",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].date",
+        "expected": "Mar 2020 – Jan 2023",
+        "actual": "Mar 2020 – Jan 2023",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[0]",
+        "expected": "Cleaned and restocked about 15 rooms a shift, including bathrooms, linens and amenities",
+        "actual": "Cleaned and restocked about 15 rooms a shift, including bathrooms, linens and amenities",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[1]",
+        "expected": "Deep cleaned carpets, curtains and furniture in vacant rooms during slow seasons",
+        "actual": "Deep cleaned carpets, curtains and furniture in vacant rooms during slow seasons",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[2]",
+        "expected": "Turned in lost items following the hotel's log procedure, including a guest's passport the day before her flight",
+        "actual": "Turned in lost items following the hotel's log procedure, including a guest's passport the day before her flight",
+        "ok": true
+      },
+      {
+        "path": "educations[0].school",
+        "expected": "Red Cliff Valley High School",
+        "actual": "Red Cliff Valley High School",
+        "ok": true
+      },
+      {
+        "path": "educations[0].date",
+        "expected": "May 2019",
+        "actual": "May 2019",
+        "ok": true
+      },
+      {
+        "path": "educations[0].gpa",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions[0]",
+        "expected": "Completed a hospitality and tourism course",
+        "actual": "Completed a hospitality and tourism course",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[0]",
+        "expected": "Cleaning: Guest rooms, suites, public areas, deep cleaning, laundry",
+        "actual": "Cleaning: Guest rooms, suites, public areas, deep cleaning, laundry",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[1]",
+        "expected": "Safety: Chemical safety, bloodborne pathogens, lost and found procedures",
+        "actual": "Safety: Chemical safety, bloodborne pathogens, lost and found procedures",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[2]",
+        "expected": "Systems: Room status apps, HotSOS, two-way radio",
+        "actual": "Systems: Room status apps, HotSOS, two-way radio",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[3]",
+        "expected": "Languages: Spanish and English (fluent)",
+        "actual": "Languages: Spanish and English (fluent)",
+        "ok": true
+      }
+    ],
+    "structural": [
+      {
+        "path": "workExperiences (count)",
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "educations (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "projects (count)",
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "skills.featuredSkills (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      },
+      {
+        "path": "custom (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      }
+    ],
+    "outOfScope": [
+      {
+        "path": "workExperiences[0].location",
+        "value": "Las Vegas, NV",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[1].location",
+        "value": "Henderson, NV",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].location",
+        "value": "Las Vegas, NV",
+        "reason": "no location field for schools",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].degree",
+        "value": "High School Diploma",
+        "reason": "not in the parser's degree list",
+        "foundInText": true
+      }
+    ],
+    "parserLines": [
+      "Lucia Morales",
+      "Las Vegas, NV | (702) 555-0191 | lucia.morales@example.com | linkedin.com/in/luciamorales",
+      "SKILLS",
+      "• Cleaning: Guest rooms, suites, public areas, deep cleaning, laundry",
+      "• Safety: Chemical safety, bloodborne pathogens, lost and found procedures",
+      "• Systems: Room status apps, HotSOS, two-way radio",
+      "• Languages: Spanish and English (fluent)",
+      "EXPERIENCE",
+      "Silver Mesa Resort and Casino ‖ Las Vegas, NV",
+      "Housekeeping Lead ‖ Feb 2023 – Present",
+      "• Clean 14 to 16 rooms and suites a shift and inspect rooms for four newer housekeepers",
+      "• Scored 96% or higher on every monthly room inspection in 2025",
+      "• Trained 12 new housekeepers on our cleaning order, linen standards and chemical safety",
+      "• Update room status in HotSOS as I go, so the front desk can release rooms to waiting guests",
+      "sooner",
+      "Juniper Flats Inn & Suites ‖ Henderson, NV",
+      "Housekeeping Associate ‖ Mar 2020 – Jan 2023",
+      "• Cleaned and restocked about 15 rooms a shift, including bathrooms, linens and amenities",
+      "• Deep cleaned carpets, curtains and furniture in vacant rooms during slow seasons",
+      "• Turned in lost items following the hotel's log procedure, including a guest's passport the day before",
+      "her flight",
+      "EDUCATION",
+      "Red Cliff Valley High School ‖ Las Vegas, NV",
+      "High School Diploma ‖ May 2019",
+      "• Completed a hospitality and tourism course"
+    ]
+  },
+  "pass": true
+}

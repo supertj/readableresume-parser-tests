@@ -1,0 +1,412 @@
+{
+  "file": "example-cook-resume-letter",
+  "template": "example-cook",
+  "doc": "resume",
+  "paper": "letter",
+  "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
+  "source": "https://docs.google.com/document/d/10pPU2xIJhBkbXiF_WxDkHvxWiSEXUZY5U-DI9r6D5BI/export?format=pdf",
+  "pdfSha256": "564018d2d2890c46e976a68d524b86e79b5eb03b17c3a8c618f4f33d56f792e9",
+  "docxSha256": "3dbbfa09c484cc14c278d4b2148e46b884252466d606ba51df2d78e40b9cde71",
+  "runAt": "2026-12-13T19:37:51+00:00",
+  "tools": {
+    "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "pdfjsDist": "3.7.107",
+    "node": "v26.3.0",
+    "pdfminerSix": "20260107",
+    "pythonDocx": "1.2.0"
+  },
+  "pages": {
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  "pageFill": 0.692,
+  "fonts": {
+    "expected": "Arial",
+    "found": [
+      "Arial-BoldMT",
+      "Arial-ItalicMT",
+      "ArialMT"
+    ],
+    "unexpected": [],
+    "whitespaceFonts": {
+      "Arial-BoldMT": 18,
+      "ArialMT": 229,
+      "Arial-ItalicMT": 9
+    },
+    "notEmbedded": [],
+    "ok": true
+  },
+  "c2Text": {
+    "forbiddenChars": [],
+    "splitWords": [],
+    "notFoundInOrder": [],
+    "missingOccurrences": [],
+    "unexpectedText": "",
+    "ok": true,
+    "firstLines": [
+      "Andre Batiste",
+      "New Orleans, LA | (504) 555-0156 | andre.batiste@example.com | linkedin.com/in/andrebatiste",
+      "SUMMARY",
+      "Lead line cook with five years on grill, saute and fry stations in high-volume restaurants. ServSafe Food",
+      "Protection Manager certified and comfortable running the line on a busy night.",
+      "EXPERIENCE",
+      "Bayou Ember Kitchen New Orleans, LA",
+      "Lead Line Cook Mar 2023 – Present",
+      "• Run the grill station on nights of 250 to 300 covers and call tickets when the sous chef is off",
+      "• Promoted from line cook after eight months; now train every new cook on grill and saute",
+      "• Rewrote the prep list by station, cutting end-of-night waste by about a third",
+      "• Check and log walk-in and line temperatures twice a shift; the kitchen passed every health inspection",
+      "Crescent Point Medical Center Metairie, LA",
+      "Kitchen Assistant Jun 2021 – Feb 2023",
+      "• Prepped and cooked about 400 patient meals a day following diet orders for low-sodium, diabetic and",
+      "soft diets",
+      "• Labeled and dated all prepped food and rotated stock first in, first out",
+      "• Washed, cut and portioned produce and proteins for the next day's menu",
+      "Magnolia Row Bistro New Orleans, LA",
+      "Server Aug 2019 – May 2021",
+      "• Served a 30-table dining room and moved to kitchen prep shifts after a year",
+      "EDUCATION",
+      "Delgrange Culinary Institute New Orleans, LA",
+      "Associate of Applied Science, Culinary Arts May 2021",
+      "• Externship on the hot line of a 120-seat restaurant",
+      "SKILLS",
+      "Stations: Grill, saute, fry, prep, expo",
+      "Kitchen: Knife work, prep lists, food cost",
+      "Certifications: ServSafe Manager, food handler card"
+    ]
+  },
+  "c3Docx": {
+    "bullets": {
+      "expected": 9,
+      "actual": 9,
+      "ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "bulletGlyphProblems": [],
+    "structureProblems": [],
+    "text": {
+      "forbiddenChars": [],
+      "splitWords": [],
+      "notFoundInOrder": [],
+      "missingOccurrences": [],
+      "unexpectedText": "",
+      "ok": true
+    },
+    "ok": true
+  },
+  "c1Parser": {
+    "parser": "OpenResume @4f8255a",
+    "passed": 31,
+    "total": 31,
+    "items": [
+      {
+        "path": "profile.name",
+        "expected": "Andre Batiste",
+        "actual": "Andre Batiste",
+        "ok": true
+      },
+      {
+        "path": "profile.email",
+        "expected": "andre.batiste@example.com",
+        "actual": "andre.batiste@example.com",
+        "ok": true
+      },
+      {
+        "path": "profile.phone",
+        "expected": "(504) 555-0156",
+        "actual": "(504) 555-0156",
+        "ok": true
+      },
+      {
+        "path": "profile.location",
+        "expected": "New Orleans, LA",
+        "actual": "New Orleans, LA",
+        "ok": true
+      },
+      {
+        "path": "profile.url",
+        "expected": "linkedin.com/in/andrebatiste",
+        "actual": "linkedin.com/in/andrebatiste",
+        "ok": true
+      },
+      {
+        "path": "profile.summary",
+        "expected": "Lead line cook with five years on grill, saute and fry stations in high-volume restaurants. ServSafe Food Protection Manager certified and comfortable running the line on a busy night.",
+        "actual": "Lead line cook with five years on grill, saute and fry stations in high-volume restaurants. ServSafe Food Protection Manager certified and comfortable running the line on a busy night.",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].company",
+        "expected": "Bayou Ember Kitchen",
+        "actual": "Bayou Ember Kitchen",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].jobTitle",
+        "expected": "Lead Line Cook",
+        "actual": "Lead Line Cook",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].date",
+        "expected": "Mar 2023 – Present",
+        "actual": "Mar 2023 – Present",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[0]",
+        "expected": "Run the grill station on nights of 250 to 300 covers and call tickets when the sous chef is off",
+        "actual": "Run the grill station on nights of 250 to 300 covers and call tickets when the sous chef is off",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[1]",
+        "expected": "Promoted from line cook after eight months; now train every new cook on grill and saute",
+        "actual": "Promoted from line cook after eight months; now train every new cook on grill and saute",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[2]",
+        "expected": "Rewrote the prep list by station, cutting end-of-night waste by about a third",
+        "actual": "Rewrote the prep list by station, cutting end-of-night waste by about a third",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[3]",
+        "expected": "Check and log walk-in and line temperatures twice a shift; the kitchen passed every health inspection",
+        "actual": "Check and log walk-in and line temperatures twice a shift; the kitchen passed every health inspection",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].company",
+        "expected": "Crescent Point Medical Center",
+        "actual": "Crescent Point Medical Center",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].jobTitle",
+        "expected": "Kitchen Assistant",
+        "actual": "Kitchen Assistant",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].date",
+        "expected": "Jun 2021 – Feb 2023",
+        "actual": "Jun 2021 – Feb 2023",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[0]",
+        "expected": "Prepped and cooked about 400 patient meals a day following diet orders for low-sodium, diabetic and soft diets",
+        "actual": "Prepped and cooked about 400 patient meals a day following diet orders for low-sodium, diabetic and soft diets",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[1]",
+        "expected": "Labeled and dated all prepped food and rotated stock first in, first out",
+        "actual": "Labeled and dated all prepped food and rotated stock first in, first out",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[2]",
+        "expected": "Washed, cut and portioned produce and proteins for the next day's menu",
+        "actual": "Washed, cut and portioned produce and proteins for the next day's menu",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].company",
+        "expected": "Magnolia Row Bistro",
+        "actual": "Magnolia Row Bistro",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].jobTitle",
+        "expected": "Server",
+        "actual": "Server",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].date",
+        "expected": "Aug 2019 – May 2021",
+        "actual": "Aug 2019 – May 2021",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].descriptions[0]",
+        "expected": "Served a 30-table dining room and moved to kitchen prep shifts after a year",
+        "actual": "Served a 30-table dining room and moved to kitchen prep shifts after a year",
+        "ok": true
+      },
+      {
+        "path": "educations[0].school",
+        "expected": "Delgrange Culinary Institute",
+        "actual": "Delgrange Culinary Institute",
+        "ok": true
+      },
+      {
+        "path": "educations[0].degree",
+        "expected": "Associate of Applied Science, Culinary Arts",
+        "actual": "Associate of Applied Science, Culinary Arts",
+        "ok": true
+      },
+      {
+        "path": "educations[0].date",
+        "expected": "May 2021",
+        "actual": "May 2021",
+        "ok": true
+      },
+      {
+        "path": "educations[0].gpa",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions[0]",
+        "expected": "Externship on the hot line of a 120-seat restaurant",
+        "actual": "Externship on the hot line of a 120-seat restaurant",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[0]",
+        "expected": "Stations: Grill, saute, fry, prep, expo",
+        "actual": "Stations: Grill, saute, fry, prep, expo",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[1]",
+        "expected": "Kitchen: Knife work, prep lists, food cost",
+        "actual": "Kitchen: Knife work, prep lists, food cost",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[2]",
+        "expected": "Certifications: ServSafe Manager, food handler card",
+        "actual": "Certifications: ServSafe Manager, food handler card",
+        "ok": true
+      }
+    ],
+    "structural": [
+      {
+        "path": "workExperiences (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "projects (count)",
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "skills.featuredSkills (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      },
+      {
+        "path": "custom (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      }
+    ],
+    "outOfScope": [
+      {
+        "path": "workExperiences[0].location",
+        "value": "New Orleans, LA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[1].location",
+        "value": "Metairie, LA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[2].location",
+        "value": "New Orleans, LA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].location",
+        "value": "New Orleans, LA",
+        "reason": "no location field for schools",
+        "foundInText": true
+      }
+    ],
+    "parserLines": [
+      "Andre Batiste",
+      "New Orleans, LA | (504) 555-0156 | andre.batiste@example.com | linkedin.com/in/andrebatiste",
+      "SUMMARY",
+      "Lead line cook with five years on grill, saute and fry stations in high-volume restaurants. ServSafe Food",
+      "Protection Manager certified and comfortable running the line on a busy night.",
+      "EXPERIENCE",
+      "Bayou Ember Kitchen ‖ New Orleans, LA",
+      "Lead Line Cook ‖ Mar 2023 – Present",
+      "• ‖ Run the grill station on nights of 250 to 300 covers and call tickets when the sous chef is off",
+      "• ‖ Promoted from line cook after eight months; now train every new cook on grill and saute",
+      "• ‖ Rewrote the prep list by station, cutting end-of-night waste by about a third",
+      "• ‖ Check and log walk-in and line temperatures twice a shift; the kitchen passed every health inspection",
+      "Crescent Point Medical Center ‖ Metairie, LA",
+      "Kitchen Assistant ‖ Jun 2021 – Feb 2023",
+      "• ‖ Prepped and cooked about 400 patient meals a day following diet orders for low-sodium, diabetic and",
+      "soft diets",
+      "• ‖ Labeled and dated all prepped food and rotated stock first in, first out",
+      "• ‖ Washed, cut and portioned produce and proteins for the next day's menu",
+      "Magnolia Row Bistro ‖ New Orleans, LA",
+      "Server ‖ Aug 2019 – May 2021",
+      "• ‖ Served a 30-table dining room and moved to kitchen prep shifts after a year",
+      "EDUCATION",
+      "Delgrange Culinary Institute ‖ New Orleans, LA",
+      "Associate of Applied Science, Culinary Arts ‖ May 2021",
+      "• ‖ Externship on the hot line of a 120-seat restaurant",
+      "SKILLS",
+      "Stations: Grill, saute, fry, prep, expo",
+      "Kitchen: Knife work, prep lists, food cost",
+      "Certifications: ServSafe Manager, food handler card"
+    ]
+  },
+  "pass": true
+}
