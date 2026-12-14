@@ -1,0 +1,380 @@
+{
+  "file": "example-barista-resume-letter",
+  "template": "example-barista",
+  "doc": "resume",
+  "paper": "letter",
+  "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
+  "source": "https://docs.google.com/document/d/1rEcXSVWeDylOdWnNxQbLdQlNKCyx3PFGJBSbboV4BcE/export?format=pdf",
+  "pdfSha256": "4418efc728092b4c55ab530b559f02b3f587dfdad411cb110b953ab2996e6190",
+  "docxSha256": "5755b657cbee9193aa4223a941db26d7e0fe05b30c0d2949c1e1cc79c60dba26",
+  "runAt": "2026-12-14T03:01:31+00:00",
+  "tools": {
+    "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "pdfjsDist": "3.7.107",
+    "node": "v26.3.0",
+    "pdfminerSix": "20260107",
+    "pythonDocx": "1.2.0"
+  },
+  "pages": {
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  "pageFill": 0.658,
+  "fonts": {
+    "expected": "Times New Roman",
+    "found": [
+      "TimesNewRomanPS-BoldMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPSMT"
+    ],
+    "unexpected": [],
+    "whitespaceFonts": {
+      "TimesNewRomanPS-BoldMT": 18,
+      "TimesNewRomanPSMT": 209,
+      "TimesNewRomanPS-ItalicMT": 9
+    },
+    "notEmbedded": [],
+    "ok": true
+  },
+  "c2Text": {
+    "forbiddenChars": [],
+    "splitWords": [],
+    "notFoundInOrder": [],
+    "missingOccurrences": [],
+    "unexpectedText": "",
+    "ok": true,
+    "firstLines": [
+      "Hannah Kowalski",
+      "Pittsburgh, PA | (412) 555-0175 | hannah.kowalski@example.com | linkedin.com/in/hannahkowalski",
+      "SUMMARY",
+      "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and",
+      "keep the line moving during the morning rush.",
+      "EXPERIENCE",
+      "Larimer Hill Roastery Pittsburgh, PA",
+      "Lead Barista Apr 2024 – Present",
+      "• Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
+      "• Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the",
+      "pastry case",
+      "• Trained seven new baristas on espresso, milk steaming and our drink recipes",
+      "• Count the cash drawer and place weekly milk and pastry orders, keeping waste under budget",
+      "Morning Kettle Cafe Pittsburgh, PA",
+      "Barista and Cashier Sep 2022 – Mar 2024",
+      "• Took orders, ran the register and made drinks and breakfast sandwiches for a line that often ran out the",
+      "door",
+      "• Suggested seasonal drinks to regulars; my shifts led the cafe in drink add-ons for three months",
+      "• Cleaned the espresso machine, grinders and seating area at close following the health checklist",
+      "EDUCATION",
+      "Ohio River Bend Community College Pittsburgh, PA",
+      "Associate of Arts, Hospitality Management Expected May 2027",
+      "• Taking classes part time while working",
+      "SKILLS",
+      "Coffee: Espresso, milk steaming, latte art, pour-over, cold brew",
+      "Cafe: Opening and closing, cash handling, food safety, inventory orders",
+      "Systems: Square POS, Toast POS",
+      "Certifications: ServSafe Food Handler"
+    ]
+  },
+  "c3Docx": {
+    "bullets": {
+      "expected": 8,
+      "actual": 8,
+      "ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "bulletGlyphProblems": [],
+    "structureProblems": [],
+    "text": {
+      "forbiddenChars": [],
+      "splitWords": [],
+      "notFoundInOrder": [],
+      "missingOccurrences": [],
+      "unexpectedText": "",
+      "ok": true
+    },
+    "ok": true
+  },
+  "c1Parser": {
+    "parser": "OpenResume @4f8255a",
+    "passed": 28,
+    "total": 28,
+    "items": [
+      {
+        "path": "profile.name",
+        "expected": "Hannah Kowalski",
+        "actual": "Hannah Kowalski",
+        "ok": true
+      },
+      {
+        "path": "profile.email",
+        "expected": "hannah.kowalski@example.com",
+        "actual": "hannah.kowalski@example.com",
+        "ok": true
+      },
+      {
+        "path": "profile.phone",
+        "expected": "(412) 555-0175",
+        "actual": "(412) 555-0175",
+        "ok": true
+      },
+      {
+        "path": "profile.location",
+        "expected": "Pittsburgh, PA",
+        "actual": "Pittsburgh, PA",
+        "ok": true
+      },
+      {
+        "path": "profile.url",
+        "expected": "linkedin.com/in/hannahkowalski",
+        "actual": "linkedin.com/in/hannahkowalski",
+        "ok": true
+      },
+      {
+        "path": "profile.summary",
+        "expected": "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush.",
+        "actual": "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush.",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].company",
+        "expected": "Larimer Hill Roastery",
+        "actual": "Larimer Hill Roastery",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].jobTitle",
+        "expected": "Lead Barista",
+        "actual": "Lead Barista",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].date",
+        "expected": "Apr 2024 – Present",
+        "actual": "Apr 2024 – Present",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[0]",
+        "expected": "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
+        "actual": "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[1]",
+        "expected": "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
+        "actual": "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[2]",
+        "expected": "Trained seven new baristas on espresso, milk steaming and our drink recipes",
+        "actual": "Trained seven new baristas on espresso, milk steaming and our drink recipes",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[3]",
+        "expected": "Count the cash drawer and place weekly milk and pastry orders, keeping waste under budget",
+        "actual": "Count the cash drawer and place weekly milk and pastry orders, keeping waste under budget",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].company",
+        "expected": "Morning Kettle Cafe",
+        "actual": "Morning Kettle Cafe",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].jobTitle",
+        "expected": "Barista and Cashier",
+        "actual": "Barista and Cashier",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].date",
+        "expected": "Sep 2022 – Mar 2024",
+        "actual": "Sep 2022 – Mar 2024",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[0]",
+        "expected": "Took orders, ran the register and made drinks and breakfast sandwiches for a line that often ran out the door",
+        "actual": "Took orders, ran the register and made drinks and breakfast sandwiches for a line that often ran out the door",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[1]",
+        "expected": "Suggested seasonal drinks to regulars; my shifts led the cafe in drink add-ons for three months",
+        "actual": "Suggested seasonal drinks to regulars; my shifts led the cafe in drink add-ons for three months",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[2]",
+        "expected": "Cleaned the espresso machine, grinders and seating area at close following the health checklist",
+        "actual": "Cleaned the espresso machine, grinders and seating area at close following the health checklist",
+        "ok": true
+      },
+      {
+        "path": "educations[0].school",
+        "expected": "Ohio River Bend Community College",
+        "actual": "Ohio River Bend Community College",
+        "ok": true
+      },
+      {
+        "path": "educations[0].degree",
+        "expected": "Associate of Arts, Hospitality Management",
+        "actual": "Associate of Arts, Hospitality Management",
+        "ok": true
+      },
+      {
+        "path": "educations[0].date",
+        "expected": "Expected May 2027",
+        "actual": "Expected May 2027",
+        "ok": true
+      },
+      {
+        "path": "educations[0].gpa",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions[0]",
+        "expected": "Taking classes part time while working",
+        "actual": "Taking classes part time while working",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[0]",
+        "expected": "Coffee: Espresso, milk steaming, latte art, pour-over, cold brew",
+        "actual": "Coffee: Espresso, milk steaming, latte art, pour-over, cold brew",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[1]",
+        "expected": "Cafe: Opening and closing, cash handling, food safety, inventory orders",
+        "actual": "Cafe: Opening and closing, cash handling, food safety, inventory orders",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[2]",
+        "expected": "Systems: Square POS, Toast POS",
+        "actual": "Systems: Square POS, Toast POS",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[3]",
+        "expected": "Certifications: ServSafe Food Handler",
+        "actual": "Certifications: ServSafe Food Handler",
+        "ok": true
+      }
+    ],
+    "structural": [
+      {
+        "path": "workExperiences (count)",
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "educations (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "projects (count)",
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "skills.featuredSkills (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      },
+      {
+        "path": "custom (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      }
+    ],
+    "outOfScope": [
+      {
+        "path": "workExperiences[0].location",
+        "value": "Pittsburgh, PA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[1].location",
+        "value": "Pittsburgh, PA",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].location",
+        "value": "Pittsburgh, PA",
+        "reason": "no location field for schools",
+        "foundInText": true
+      }
+    ],
+    "parserLines": [
+      "Hannah Kowalski",
+      "Pittsburgh, PA | (412) 555-0175 | hannah.kowalski@example.com | linkedin.com/in/hannahkowalski",
+      "SUMMARY",
+      "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and",
+      "keep the line moving during the morning rush.",
+      "EXPERIENCE",
+      "Larimer Hill Roastery ‖ Pittsburgh, PA",
+      "Lead Barista ‖ Apr 2024 – Present",
+      "• ‖ Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
+      "• ‖ Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the",
+      "pastry case",
+      "• ‖ Trained seven new baristas on espresso, milk steaming and our drink recipes",
+      "• ‖ Count the cash drawer and place weekly milk and pastry orders, keeping waste under budget",
+      "Morning Kettle Cafe ‖ Pittsburgh, PA",
+      "Barista and Cashier ‖ Sep 2022 – Mar 2024",
+      "• ‖ Took orders, ran the register and made drinks and breakfast sandwiches for a line that often ran out the",
+      "door",
+      "• ‖ Suggested seasonal drinks to regulars; my shifts led the cafe in drink add-ons for three months",
+      "• ‖ Cleaned the espresso machine, grinders and seating area at close following the health checklist",
+      "EDUCATION",
+      "Ohio River Bend Community College ‖ Pittsburgh, PA",
+      "Associate of Arts, Hospitality Management ‖ Expected May 2027",
+      "• ‖ Taking classes part time while working",
+      "SKILLS",
+      "Coffee: Espresso, milk steaming, latte art, pour-over, cold brew",
+      "Cafe: Opening and closing, cash handling, food safety, inventory orders",
+      "Systems: Square POS, Toast POS",
+      "Certifications: ServSafe Food Handler"
+    ]
+  },
+  "pass": true
+}

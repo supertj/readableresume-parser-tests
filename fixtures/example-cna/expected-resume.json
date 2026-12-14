@@ -1,0 +1,172 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Rosa Delgado",
+      "email": "rosa.delgado@example.com",
+      "phone": "(916) 555-0182",
+      "location": "Sacramento, CA",
+      "url": "linkedin.com/in/rosadelgadocna",
+      "summary": "California-certified nursing assistant with four years of patient care in a skilled nursing facility and a hospital. BLS certified and fluent in English and Spanish."
+    },
+    "workExperiences": [
+      {
+        "company": "Calder Oaks Medical Center",
+        "jobTitle": "Certified Nursing Assistant",
+        "date": "Jun 2024 – Present",
+        "descriptions": [
+          "Care for 8 to 10 patients a shift on a 30-bed medical-surgical unit, working with two to three RNs",
+          "Take and chart vital signs, weights, and intake and output in Epic every four hours",
+          "Turn and reposition high-risk patients every two hours; the unit had no new pressure injuries in my last six months",
+          "Help patients walk after surgery and use gait belts and lifts for safe transfers"
+        ]
+      },
+      {
+        "company": "Brindlewood Care Center",
+        "jobTitle": "Certified Nursing Assistant",
+        "date": "Mar 2022 – May 2024",
+        "descriptions": [
+          "Helped 12 long-term residents a shift with bathing, dressing, meals and toileting",
+          "Spotted a resident's sudden confusion and reported it to the charge nurse, who found a urinary tract infection early",
+          "Trained five new CNAs on the facility's lift equipment and daily care routines"
+        ]
+      },
+      {
+        "company": "Marrowstone Senior Living",
+        "jobTitle": "Dietary Assistant",
+        "date": "Aug 2020 – Feb 2022",
+        "descriptions": [
+          "Prepared and delivered about 90 meal trays a day, checking each one against diet orders and allergies"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "Delta Crest Health Careers Institute",
+        "date": "Feb 2022",
+        "gpa": "",
+        "descriptions": [
+          "Supervised clinical training in a skilled nursing facility"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Certifications: California Certified Nurse Assistant, BLS (American Heart Association)",
+        "Patient care: Vital signs, intake and output, transfers, fall prevention, catheter care",
+        "Systems: Epic, PointClickCare",
+        "Languages: English and Spanish (fluent)"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "Sacramento, CA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Elk Grove, CA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[2].location",
+      "value": "Roseville, CA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "Sacramento, CA",
+      "reason": "no location field for schools"
+    },
+    {
+      "path": "educations[0].degree",
+      "value": "Nurse Assistant Training Program (160 hours)",
+      "reason": "not in the parser's degree list"
+    }
+  ],
+  "textSequence": [
+    "Rosa Delgado",
+    "Sacramento, CA",
+    "(916) 555-0182",
+    "rosa.delgado@example.com",
+    "linkedin.com/in/rosadelgadocna",
+    "SUMMARY",
+    "California-certified nursing assistant with four years of patient care in a skilled nursing facility and a hospital. BLS certified and fluent in English and Spanish.",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Calder Oaks Medical Center",
+        "Certified Nursing Assistant",
+        "Jun 2024 – Present",
+        "Sacramento, CA"
+      ]
+    },
+    "Care for 8 to 10 patients a shift on a 30-bed medical-surgical unit, working with two to three RNs",
+    "Take and chart vital signs, weights, and intake and output in Epic every four hours",
+    "Turn and reposition high-risk patients every two hours; the unit had no new pressure injuries in my last six months",
+    "Help patients walk after surgery and use gait belts and lifts for safe transfers",
+    {
+      "anyOrder": [
+        "Brindlewood Care Center",
+        "Certified Nursing Assistant",
+        "Mar 2022 – May 2024",
+        "Elk Grove, CA"
+      ]
+    },
+    "Helped 12 long-term residents a shift with bathing, dressing, meals and toileting",
+    "Spotted a resident's sudden confusion and reported it to the charge nurse, who found a urinary tract infection early",
+    "Trained five new CNAs on the facility's lift equipment and daily care routines",
+    {
+      "anyOrder": [
+        "Marrowstone Senior Living",
+        "Dietary Assistant",
+        "Aug 2020 – Feb 2022",
+        "Roseville, CA"
+      ]
+    },
+    "Prepared and delivered about 90 meal trays a day, checking each one against diet orders and allergies",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "Delta Crest Health Careers Institute",
+        "Sacramento, CA",
+        "Nurse Assistant Training Program (160 hours)",
+        "Feb 2022"
+      ]
+    },
+    "Supervised clinical training in a skilled nursing facility",
+    "CERTIFICATIONS AND SKILLS",
+    "Certifications: California Certified Nurse Assistant, BLS (American Heart Association)",
+    "Patient care: Vital signs, intake and output, transfers, fall prevention, catheter care",
+    "Systems: Epic, PointClickCare",
+    "Languages: English and Spanish (fluent)"
+  ],
+  "template": "example-cna",
+  "doc": "resume",
+  "font": "Arial",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Care for 8 to 10 patients a shift on a 30-bed medical-surgical unit, working with two to three RNs",
+    "Take and chart vital signs, weights, and intake and output in Epic every four hours",
+    "Turn and reposition high-risk patients every two hours; the unit had no new pressure injuries in my last six months",
+    "Help patients walk after surgery and use gait belts and lifts for safe transfers",
+    "Helped 12 long-term residents a shift with bathing, dressing, meals and toileting",
+    "Spotted a resident's sudden confusion and reported it to the charge nurse, who found a urinary tract infection early",
+    "Trained five new CNAs on the facility's lift equipment and daily care routines",
+    "Prepared and delivered about 90 meal trays a day, checking each one against diet orders and allergies",
+    "Supervised clinical training in a skilled nursing facility"
+  ]
+}

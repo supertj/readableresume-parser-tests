@@ -1,0 +1,143 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "phone": "(804) 555-0147",
+      "location": "Richmond, VA",
+      "url": "linkedin.com/in/priyanairfrontdesk",
+      "summary": "Front desk receptionist with five years greeting visitors, answering multi-line phones and managing schedules in dental and legal offices. Calm with a full waiting room and careful with patient records."
+    },
+    "workExperiences": [
+      {
+        "company": "Westhaven Family Dental",
+        "jobTitle": "Front Desk Coordinator",
+        "date": "Mar 2023 – Present",
+        "descriptions": [
+          "Check in about 45 patients a day for four dentists and two hygienists and verify insurance before each visit",
+          "Answer a five-line phone system and book appointments in Dentrix, keeping the schedule at about 95% full",
+          "Started reminder texts and calls two days ahead; missed appointments fell from 11% to 6%",
+          "Take copays and payments and balance the front desk drawer and card batch at close"
+        ]
+      },
+      {
+        "company": "Ashby & Prell LLP",
+        "jobTitle": "Receptionist and Office Assistant",
+        "date": "Jun 2021 – Feb 2023",
+        "descriptions": [
+          "Greeted clients, routed about 80 calls a day to 12 attorneys and took detailed messages",
+          "Booked conference rooms, ordered office supplies and sorted incoming mail and courier deliveries",
+          "Scanned and filed client documents in the firm's document system"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "James Brandt Community College",
+        "degree": "Associate of Applied Science, Administrative Support Technology",
+        "date": "May 2021",
+        "gpa": "",
+        "descriptions": [
+          "Coursework: Medical Office Procedures, Business Communication, Microsoft Office"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Front desk: Multi-line phones, scheduling, check-in, insurance verification, payments",
+        "Systems: Dentrix, Microsoft Outlook, Word, Excel, Google Calendar",
+        "Other: HIPAA-compliant records, typing 70 words per minute"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "Richmond, VA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Richmond, VA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "Glen Allen, VA",
+      "reason": "no location field for schools"
+    }
+  ],
+  "textSequence": [
+    "Priya Nair",
+    "Richmond, VA",
+    "(804) 555-0147",
+    "priya.nair@example.com",
+    "linkedin.com/in/priyanairfrontdesk",
+    "SUMMARY",
+    "Front desk receptionist with five years greeting visitors, answering multi-line phones and managing schedules in dental and legal offices. Calm with a full waiting room and careful with patient records.",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Westhaven Family Dental",
+        "Front Desk Coordinator",
+        "Mar 2023 – Present",
+        "Richmond, VA"
+      ]
+    },
+    "Check in about 45 patients a day for four dentists and two hygienists and verify insurance before each visit",
+    "Answer a five-line phone system and book appointments in Dentrix, keeping the schedule at about 95% full",
+    "Started reminder texts and calls two days ahead; missed appointments fell from 11% to 6%",
+    "Take copays and payments and balance the front desk drawer and card batch at close",
+    {
+      "anyOrder": [
+        "Ashby & Prell LLP",
+        "Receptionist and Office Assistant",
+        "Jun 2021 – Feb 2023",
+        "Richmond, VA"
+      ]
+    },
+    "Greeted clients, routed about 80 calls a day to 12 attorneys and took detailed messages",
+    "Booked conference rooms, ordered office supplies and sorted incoming mail and courier deliveries",
+    "Scanned and filed client documents in the firm's document system",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "James Brandt Community College",
+        "Glen Allen, VA",
+        "Associate of Applied Science, Administrative Support Technology",
+        "May 2021"
+      ]
+    },
+    "Coursework: Medical Office Procedures, Business Communication, Microsoft Office",
+    "SKILLS",
+    "Front desk: Multi-line phones, scheduling, check-in, insurance verification, payments",
+    "Systems: Dentrix, Microsoft Outlook, Word, Excel, Google Calendar",
+    "Other: HIPAA-compliant records, typing 70 words per minute"
+  ],
+  "template": "example-receptionist",
+  "doc": "resume",
+  "font": "Verdana",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Check in about 45 patients a day for four dentists and two hygienists and verify insurance before each visit",
+    "Answer a five-line phone system and book appointments in Dentrix, keeping the schedule at about 95% full",
+    "Started reminder texts and calls two days ahead; missed appointments fell from 11% to 6%",
+    "Take copays and payments and balance the front desk drawer and card batch at close",
+    "Greeted clients, routed about 80 calls a day to 12 attorneys and took detailed messages",
+    "Booked conference rooms, ordered office supplies and sorted incoming mail and courier deliveries",
+    "Scanned and filed client documents in the firm's document system",
+    "Coursework: Medical Office Procedures, Business Communication, Microsoft Office"
+  ]
+}

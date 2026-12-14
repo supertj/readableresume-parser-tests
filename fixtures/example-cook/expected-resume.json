@@ -1,0 +1,166 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Andre Batiste",
+      "email": "andre.batiste@example.com",
+      "phone": "(504) 555-0156",
+      "location": "New Orleans, LA",
+      "url": "linkedin.com/in/andrebatiste",
+      "summary": "Lead line cook with six years in restaurant and hospital kitchens. I work grill, saute and fry and call tickets when the sous chef is off. ServSafe Food Protection Manager certified."
+    },
+    "workExperiences": [
+      {
+        "company": "Bayou Ember Kitchen",
+        "jobTitle": "Lead Line Cook",
+        "date": "Mar 2023 – Present",
+        "descriptions": [
+          "Run the grill station on nights of 250 to 300 covers and call tickets when the sous chef is off",
+          "Promoted from line cook after eight months; now train every new cook on grill and saute",
+          "Rewrote the prep list by station, cutting end-of-night waste by about a third",
+          "Check and log walk-in and line temperatures twice a shift; the kitchen passed every health inspection"
+        ]
+      },
+      {
+        "company": "Crescent Point Medical Center",
+        "jobTitle": "Kitchen Assistant",
+        "date": "Jun 2021 – Feb 2023",
+        "descriptions": [
+          "Prepped and cooked about 400 patient meals a day following diet orders for low-sodium, diabetic and soft diets",
+          "Labeled and dated all prepped food and rotated stock first in, first out",
+          "Washed, cut and portioned produce and proteins for the next day's menu"
+        ]
+      },
+      {
+        "company": "Magnolia Row Bistro",
+        "jobTitle": "Server",
+        "date": "Aug 2019 – May 2021",
+        "descriptions": [
+          "Served a 30-table dining room and moved to kitchen prep shifts after a year"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "Delgrange Culinary Institute",
+        "degree": "Associate of Applied Science, Culinary Arts",
+        "date": "May 2021",
+        "gpa": "",
+        "descriptions": [
+          "Externship on the hot line of a 120-seat restaurant"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Stations: Grill, saute, fry, prep, expo",
+        "Kitchen: Knife work, prep lists, food cost",
+        "Certifications: ServSafe Manager, food handler card"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "New Orleans, LA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Metairie, LA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[2].location",
+      "value": "New Orleans, LA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "New Orleans, LA",
+      "reason": "no location field for schools"
+    }
+  ],
+  "textSequence": [
+    "Andre Batiste",
+    "New Orleans, LA",
+    "(504) 555-0156",
+    "andre.batiste@example.com",
+    "linkedin.com/in/andrebatiste",
+    "SUMMARY",
+    "Lead line cook with six years in restaurant and hospital kitchens. I work grill, saute and fry and call tickets when the sous chef is off. ServSafe Food Protection Manager certified.",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Bayou Ember Kitchen",
+        "Lead Line Cook",
+        "Mar 2023 – Present",
+        "New Orleans, LA"
+      ]
+    },
+    "Run the grill station on nights of 250 to 300 covers and call tickets when the sous chef is off",
+    "Promoted from line cook after eight months; now train every new cook on grill and saute",
+    "Rewrote the prep list by station, cutting end-of-night waste by about a third",
+    "Check and log walk-in and line temperatures twice a shift; the kitchen passed every health inspection",
+    {
+      "anyOrder": [
+        "Crescent Point Medical Center",
+        "Kitchen Assistant",
+        "Jun 2021 – Feb 2023",
+        "Metairie, LA"
+      ]
+    },
+    "Prepped and cooked about 400 patient meals a day following diet orders for low-sodium, diabetic and soft diets",
+    "Labeled and dated all prepped food and rotated stock first in, first out",
+    "Washed, cut and portioned produce and proteins for the next day's menu",
+    {
+      "anyOrder": [
+        "Magnolia Row Bistro",
+        "Server",
+        "Aug 2019 – May 2021",
+        "New Orleans, LA"
+      ]
+    },
+    "Served a 30-table dining room and moved to kitchen prep shifts after a year",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "Delgrange Culinary Institute",
+        "New Orleans, LA",
+        "Associate of Applied Science, Culinary Arts",
+        "May 2021"
+      ]
+    },
+    "Externship on the hot line of a 120-seat restaurant",
+    "SKILLS",
+    "Stations: Grill, saute, fry, prep, expo",
+    "Kitchen: Knife work, prep lists, food cost",
+    "Certifications: ServSafe Manager, food handler card"
+  ],
+  "template": "example-cook",
+  "doc": "resume",
+  "font": "Arial",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Run the grill station on nights of 250 to 300 covers and call tickets when the sous chef is off",
+    "Promoted from line cook after eight months; now train every new cook on grill and saute",
+    "Rewrote the prep list by station, cutting end-of-night waste by about a third",
+    "Check and log walk-in and line temperatures twice a shift; the kitchen passed every health inspection",
+    "Prepped and cooked about 400 patient meals a day following diet orders for low-sodium, diabetic and soft diets",
+    "Labeled and dated all prepped food and rotated stock first in, first out",
+    "Washed, cut and portioned produce and proteins for the next day's menu",
+    "Served a 30-table dining room and moved to kitchen prep shifts after a year",
+    "Externship on the hot line of a 120-seat restaurant"
+  ]
+}

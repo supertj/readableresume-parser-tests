@@ -1,0 +1,145 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Hannah Kowalski",
+      "email": "hannah.kowalski@example.com",
+      "phone": "(412) 555-0175",
+      "location": "Pittsburgh, PA",
+      "url": "linkedin.com/in/hannahkowalski",
+      "summary": "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush."
+    },
+    "workExperiences": [
+      {
+        "company": "Larimer Hill Roastery",
+        "jobTitle": "Lead Barista",
+        "date": "Apr 2024 – Present",
+        "descriptions": [
+          "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
+          "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
+          "Trained seven new baristas on espresso, milk steaming and our drink recipes",
+          "Count the cash drawer and place weekly milk and pastry orders, keeping waste under budget"
+        ]
+      },
+      {
+        "company": "Morning Kettle Cafe",
+        "jobTitle": "Barista and Cashier",
+        "date": "Sep 2022 – Mar 2024",
+        "descriptions": [
+          "Took orders, ran the register and made drinks and breakfast sandwiches for a line that often ran out the door",
+          "Suggested seasonal drinks to regulars; my shifts led the cafe in drink add-ons for three months",
+          "Cleaned the espresso machine, grinders and seating area at close following the health checklist"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "Ohio River Bend Community College",
+        "degree": "Associate of Arts, Hospitality Management",
+        "date": "Expected May 2027",
+        "gpa": "",
+        "descriptions": [
+          "Taking classes part time while working"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Coffee: Espresso, milk steaming, latte art, pour-over, cold brew",
+        "Cafe: Opening and closing, cash handling, food safety, inventory orders",
+        "Systems: Square POS, Toast POS",
+        "Certifications: ServSafe Food Handler"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "Pittsburgh, PA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Pittsburgh, PA",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "Pittsburgh, PA",
+      "reason": "no location field for schools"
+    }
+  ],
+  "textSequence": [
+    "Hannah Kowalski",
+    "Pittsburgh, PA",
+    "(412) 555-0175",
+    "hannah.kowalski@example.com",
+    "linkedin.com/in/hannahkowalski",
+    "SUMMARY",
+    "Lead barista with four years making espresso drinks at busy cafes. I open the store, train new baristas and keep the line moving during the morning rush.",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Larimer Hill Roastery",
+        "Lead Barista",
+        "Apr 2024 – Present",
+        "Pittsburgh, PA"
+      ]
+    },
+    "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
+    "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
+    "Trained seven new baristas on espresso, milk steaming and our drink recipes",
+    "Count the cash drawer and place weekly milk and pastry orders, keeping waste under budget",
+    {
+      "anyOrder": [
+        "Morning Kettle Cafe",
+        "Barista and Cashier",
+        "Sep 2022 – Mar 2024",
+        "Pittsburgh, PA"
+      ]
+    },
+    "Took orders, ran the register and made drinks and breakfast sandwiches for a line that often ran out the door",
+    "Suggested seasonal drinks to regulars; my shifts led the cafe in drink add-ons for three months",
+    "Cleaned the espresso machine, grinders and seating area at close following the health checklist",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "Ohio River Bend Community College",
+        "Pittsburgh, PA",
+        "Associate of Arts, Hospitality Management",
+        "Expected May 2027"
+      ]
+    },
+    "Taking classes part time while working",
+    "SKILLS",
+    "Coffee: Espresso, milk steaming, latte art, pour-over, cold brew",
+    "Cafe: Opening and closing, cash handling, food safety, inventory orders",
+    "Systems: Square POS, Toast POS",
+    "Certifications: ServSafe Food Handler"
+  ],
+  "template": "example-barista",
+  "doc": "resume",
+  "font": "Times New Roman",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Work the bar with two other baristas on weekday mornings, when our team makes about 300 drinks",
+    "Open the cafe four days a week, dialing in espresso, checking fridge temperatures and setting up the pastry case",
+    "Trained seven new baristas on espresso, milk steaming and our drink recipes",
+    "Count the cash drawer and place weekly milk and pastry orders, keeping waste under budget",
+    "Took orders, ran the register and made drinks and breakfast sandwiches for a line that often ran out the door",
+    "Suggested seasonal drinks to regulars; my shifts led the cafe in drink add-ons for three months",
+    "Cleaned the espresso machine, grinders and seating area at close following the health checklist",
+    "Taking classes part time while working"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Brianna Lewis",
+      "email": "brianna.lewis@example.com",
+      "phone": "(502) 555-0164",
+      "location": "Louisville, KY",
+      "url": "linkedin.com/in/briannalewis",
+      "summary": "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new cashiers and resolve returns and price questions."
+    },
+    "workExperiences": [
+      {
+        "company": "Lindell Fresh Market",
+        "jobTitle": "Head Cashier",
+        "date": "Jan 2025 – Present",
+        "descriptions": [
+          "Run one of 10 registers and cover self-checkout, handling about 250 transactions a shift",
+          "Help close out the other registers at night; my drawer was within $2 on every count in 2025",
+          "Trained 11 new cashiers last year on the register, coupons, EBT and age checks",
+          "Handle returns, price checks and customer complaints before they need the store manager"
+        ]
+      },
+      {
+        "company": "Lindell Fresh Market",
+        "jobTitle": "Cashier",
+        "date": "Sep 2023 – Dec 2024",
+        "descriptions": [
+          "Scanned and bagged orders, took cash, card and EBT payments and kept my lane stocked and clean",
+          "Signed up 140 customers for the store rewards card, the most on the front end in my first year"
+        ]
+      },
+      {
+        "company": "Bluegrass Bowl & Arcade",
+        "jobTitle": "Counter Worker",
+        "date": "Jun 2022 – Aug 2023",
+        "descriptions": [
+          "Took food and game card orders at a busy counter and counted down the cash drawer at close"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "Southgate Hills High School",
+        "date": "May 2022",
+        "gpa": "",
+        "descriptions": [
+          "Business and marketing pathway; DECA member"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Register: Cash handling, card and EBT payments, coupons, returns and exchanges",
+        "Systems: NCR POS, self-checkout, Microsoft Excel",
+        "Customer service: Price checks, complaints, rewards sign-ups"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "Louisville, KY",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Louisville, KY",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[2].location",
+      "value": "Jeffersontown, KY",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "Louisville, KY",
+      "reason": "no location field for schools"
+    },
+    {
+      "path": "educations[0].degree",
+      "value": "High School Diploma",
+      "reason": "not in the parser's degree list"
+    }
+  ],
+  "textSequence": [
+    "Brianna Lewis",
+    "Louisville, KY",
+    "(502) 555-0164",
+    "brianna.lewis@example.com",
+    "linkedin.com/in/briannalewis",
+    "SUMMARY",
+    "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new cashiers and resolve returns and price questions.",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Lindell Fresh Market",
+        "Head Cashier",
+        "Jan 2025 – Present",
+        "Louisville, KY"
+      ]
+    },
+    "Run one of 10 registers and cover self-checkout, handling about 250 transactions a shift",
+    "Help close out the other registers at night; my drawer was within $2 on every count in 2025",
+    "Trained 11 new cashiers last year on the register, coupons, EBT and age checks",
+    "Handle returns, price checks and customer complaints before they need the store manager",
+    {
+      "anyOrder": [
+        "Lindell Fresh Market",
+        "Cashier",
+        "Sep 2023 – Dec 2024",
+        "Louisville, KY"
+      ]
+    },
+    "Scanned and bagged orders, took cash, card and EBT payments and kept my lane stocked and clean",
+    "Signed up 140 customers for the store rewards card, the most on the front end in my first year",
+    {
+      "anyOrder": [
+        "Bluegrass Bowl & Arcade",
+        "Counter Worker",
+        "Jun 2022 – Aug 2023",
+        "Jeffersontown, KY"
+      ]
+    },
+    "Took food and game card orders at a busy counter and counted down the cash drawer at close",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "Southgate Hills High School",
+        "Louisville, KY",
+        "High School Diploma",
+        "May 2022"
+      ]
+    },
+    "Business and marketing pathway; DECA member",
+    "SKILLS",
+    "Register: Cash handling, card and EBT payments, coupons, returns and exchanges",
+    "Systems: NCR POS, self-checkout, Microsoft Excel",
+    "Customer service: Price checks, complaints, rewards sign-ups"
+  ],
+  "template": "example-cashier",
+  "doc": "resume",
+  "font": "Times New Roman",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Run one of 10 registers and cover self-checkout, handling about 250 transactions a shift",
+    "Help close out the other registers at night; my drawer was within $2 on every count in 2025",
+    "Trained 11 new cashiers last year on the register, coupons, EBT and age checks",
+    "Handle returns, price checks and customer complaints before they need the store manager",
+    "Scanned and bagged orders, took cash, card and EBT payments and kept my lane stocked and clean",
+    "Signed up 140 customers for the store rewards card, the most on the front end in my first year",
+    "Took food and game card orders at a busy counter and counted down the cash drawer at close",
+    "Business and marketing pathway; DECA member"
+  ]
+}

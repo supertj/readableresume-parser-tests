@@ -1,0 +1,402 @@
+{
+  "file": "example-cashier-resume-letter",
+  "template": "example-cashier",
+  "doc": "resume",
+  "paper": "letter",
+  "exportPath": "B1: Google Docs File > Download > PDF (public export URL)",
+  "source": "https://docs.google.com/document/d/1LdETG-pDPp-tg_iaYlUBdZD-v8k9RduaMlARYAieCDo/export?format=pdf",
+  "pdfSha256": "9346385f6bbaa9951dda91c660692e471a4a72e5e8ff54da7382999e7e97e167",
+  "docxSha256": "e860a438b21b1fe487bbd4bf1c991e8784742b0d8688101443da72656c5c12e1",
+  "runAt": "2026-12-13T20:24:20+00:00",
+  "tools": {
+    "openResumeCommit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "pdfjsDist": "3.7.107",
+    "node": "v26.3.0",
+    "pdfminerSix": "20260107",
+    "pythonDocx": "1.2.0"
+  },
+  "pages": {
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  "pageFill": 0.65,
+  "fonts": {
+    "expected": "Times New Roman",
+    "found": [
+      "TimesNewRomanPS-BoldMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPSMT"
+    ],
+    "unexpected": [],
+    "whitespaceFonts": {
+      "TimesNewRomanPS-BoldMT": 20,
+      "TimesNewRomanPSMT": 214,
+      "TimesNewRomanPS-ItalicMT": 5
+    },
+    "notEmbedded": [],
+    "ok": true
+  },
+  "c2Text": {
+    "forbiddenChars": [],
+    "splitWords": [],
+    "notFoundInOrder": [],
+    "missingOccurrences": [],
+    "unexpectedText": "",
+    "ok": true,
+    "firstLines": [
+      "Brianna Lewis",
+      "Louisville, KY | (502) 555-0164 | brianna.lewis@example.com | linkedin.com/in/briannalewis",
+      "SUMMARY",
+      "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new",
+      "cashiers and resolve returns and price questions.",
+      "EXPERIENCE",
+      "Lindell Fresh Market Louisville, KY",
+      "Head Cashier Jan 2025 – Present",
+      "• Run one of 10 registers and cover self-checkout, handling about 250 transactions a shift",
+      "• Help close out the other registers at night; my drawer was within $2 on every count in 2025",
+      "• Trained 11 new cashiers last year on the register, coupons, EBT and age checks",
+      "• Handle returns, price checks and customer complaints before they need the store manager",
+      "Lindell Fresh Market Louisville, KY",
+      "Cashier Sep 2023 – Dec 2024",
+      "• Scanned and bagged orders, took cash, card and EBT payments and kept my lane stocked and clean",
+      "• Signed up 140 customers for the store rewards card, the most on the front end in my first year",
+      "Bluegrass Bowl & Arcade Jeffersontown, KY",
+      "Counter Worker Jun 2022 – Aug 2023",
+      "• Took food and game card orders at a busy counter and counted down the cash drawer at close",
+      "EDUCATION",
+      "Southgate Hills High School Louisville, KY",
+      "High School Diploma May 2022",
+      "• Business and marketing pathway; DECA member",
+      "SKILLS",
+      "Register: Cash handling, card and EBT payments, coupons, returns and exchanges",
+      "Systems: NCR POS, self-checkout, Microsoft Excel",
+      "Customer service: Price checks, complaints, rewards sign-ups"
+    ]
+  },
+  "c3Docx": {
+    "bullets": {
+      "expected": 8,
+      "actual": 8,
+      "ok": true,
+      "missing": [],
+      "unexpected": []
+    },
+    "bulletGlyphProblems": [],
+    "structureProblems": [],
+    "text": {
+      "forbiddenChars": [],
+      "splitWords": [],
+      "notFoundInOrder": [],
+      "missingOccurrences": [],
+      "unexpectedText": "",
+      "ok": true
+    },
+    "ok": true
+  },
+  "c1Parser": {
+    "parser": "OpenResume @4f8255a",
+    "passed": 29,
+    "total": 29,
+    "items": [
+      {
+        "path": "profile.name",
+        "expected": "Brianna Lewis",
+        "actual": "Brianna Lewis",
+        "ok": true
+      },
+      {
+        "path": "profile.email",
+        "expected": "brianna.lewis@example.com",
+        "actual": "brianna.lewis@example.com",
+        "ok": true
+      },
+      {
+        "path": "profile.phone",
+        "expected": "(502) 555-0164",
+        "actual": "(502) 555-0164",
+        "ok": true
+      },
+      {
+        "path": "profile.location",
+        "expected": "Louisville, KY",
+        "actual": "Louisville, KY",
+        "ok": true
+      },
+      {
+        "path": "profile.url",
+        "expected": "linkedin.com/in/briannalewis",
+        "actual": "linkedin.com/in/briannalewis",
+        "ok": true
+      },
+      {
+        "path": "profile.summary",
+        "expected": "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new cashiers and resolve returns and price questions.",
+        "actual": "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new cashiers and resolve returns and price questions.",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].company",
+        "expected": "Lindell Fresh Market",
+        "actual": "Lindell Fresh Market",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].jobTitle",
+        "expected": "Head Cashier",
+        "actual": "Head Cashier",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].date",
+        "expected": "Jan 2025 – Present",
+        "actual": "Jan 2025 – Present",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[0]",
+        "expected": "Run one of 10 registers and cover self-checkout, handling about 250 transactions a shift",
+        "actual": "Run one of 10 registers and cover self-checkout, handling about 250 transactions a shift",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[1]",
+        "expected": "Help close out the other registers at night; my drawer was within $2 on every count in 2025",
+        "actual": "Help close out the other registers at night; my drawer was within $2 on every count in 2025",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[2]",
+        "expected": "Trained 11 new cashiers last year on the register, coupons, EBT and age checks",
+        "actual": "Trained 11 new cashiers last year on the register, coupons, EBT and age checks",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions[3]",
+        "expected": "Handle returns, price checks and customer complaints before they need the store manager",
+        "actual": "Handle returns, price checks and customer complaints before they need the store manager",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].company",
+        "expected": "Lindell Fresh Market",
+        "actual": "Lindell Fresh Market",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].jobTitle",
+        "expected": "Cashier",
+        "actual": "Cashier",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].date",
+        "expected": "Sep 2023 – Dec 2024",
+        "actual": "Sep 2023 – Dec 2024",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[0]",
+        "expected": "Scanned and bagged orders, took cash, card and EBT payments and kept my lane stocked and clean",
+        "actual": "Scanned and bagged orders, took cash, card and EBT payments and kept my lane stocked and clean",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions[1]",
+        "expected": "Signed up 140 customers for the store rewards card, the most on the front end in my first year",
+        "actual": "Signed up 140 customers for the store rewards card, the most on the front end in my first year",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].company",
+        "expected": "Bluegrass Bowl & Arcade",
+        "actual": "Bluegrass Bowl & Arcade",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].jobTitle",
+        "expected": "Counter Worker",
+        "actual": "Counter Worker",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].date",
+        "expected": "Jun 2022 – Aug 2023",
+        "actual": "Jun 2022 – Aug 2023",
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].descriptions[0]",
+        "expected": "Took food and game card orders at a busy counter and counted down the cash drawer at close",
+        "actual": "Took food and game card orders at a busy counter and counted down the cash drawer at close",
+        "ok": true
+      },
+      {
+        "path": "educations[0].school",
+        "expected": "Southgate Hills High School",
+        "actual": "Southgate Hills High School",
+        "ok": true
+      },
+      {
+        "path": "educations[0].date",
+        "expected": "May 2022",
+        "actual": "May 2022",
+        "ok": true
+      },
+      {
+        "path": "educations[0].gpa",
+        "expected": "",
+        "actual": "",
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions[0]",
+        "expected": "Business and marketing pathway; DECA member",
+        "actual": "Business and marketing pathway; DECA member",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[0]",
+        "expected": "Register: Cash handling, card and EBT payments, coupons, returns and exchanges",
+        "actual": "Register: Cash handling, card and EBT payments, coupons, returns and exchanges",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[1]",
+        "expected": "Systems: NCR POS, self-checkout, Microsoft Excel",
+        "actual": "Systems: NCR POS, self-checkout, Microsoft Excel",
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions[2]",
+        "expected": "Customer service: Price checks, complaints, rewards sign-ups",
+        "actual": "Customer service: Price checks, complaints, rewards sign-ups",
+        "ok": true
+      }
+    ],
+    "structural": [
+      {
+        "path": "workExperiences (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[0].descriptions (count)",
+        "expected": 4,
+        "actual": 4,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[1].descriptions (count)",
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      {
+        "path": "workExperiences[2].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "educations[0].descriptions (count)",
+        "expected": 1,
+        "actual": 1,
+        "ok": true
+      },
+      {
+        "path": "projects (count)",
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "path": "skills.descriptions (count)",
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      {
+        "path": "skills.featuredSkills (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      },
+      {
+        "path": "custom (empty)",
+        "expected": [],
+        "actual": [],
+        "ok": true
+      }
+    ],
+    "outOfScope": [
+      {
+        "path": "workExperiences[0].location",
+        "value": "Louisville, KY",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[1].location",
+        "value": "Louisville, KY",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "workExperiences[2].location",
+        "value": "Jeffersontown, KY",
+        "reason": "no location field for jobs",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].location",
+        "value": "Louisville, KY",
+        "reason": "no location field for schools",
+        "foundInText": true
+      },
+      {
+        "path": "educations[0].degree",
+        "value": "High School Diploma",
+        "reason": "not in the parser's degree list",
+        "foundInText": true
+      }
+    ],
+    "parserLines": [
+      "Brianna Lewis",
+      "Louisville, KY | (502) 555-0164 | brianna.lewis@example.com | linkedin.com/in/briannalewis",
+      "SUMMARY",
+      "Head cashier with three years on a busy grocery front end. I handle about 250 transactions a shift, train new",
+      "cashiers and resolve returns and price questions.",
+      "EXPERIENCE",
+      "Lindell Fresh Market ‖ Louisville, KY",
+      "Head Cashier ‖ Jan 2025 – Present",
+      "• ‖ Run one of 10 registers and cover self-checkout, handling about 250 transactions a shift",
+      "• ‖ Help close out the other registers at night; my drawer was within $2 on every count in 2025",
+      "• ‖ Trained 11 new cashiers last year on the register, coupons, EBT and age checks",
+      "• ‖ Handle returns, price checks and customer complaints before they need the store manager",
+      "Lindell Fresh Market ‖ Louisville, KY",
+      "Cashier ‖ Sep 2023 – Dec 2024",
+      "• ‖ Scanned and bagged orders, took cash, card and EBT payments and kept my lane stocked and clean",
+      "• ‖ Signed up 140 customers for the store rewards card, the most on the front end in my first year",
+      "Bluegrass Bowl & Arcade ‖ Jeffersontown, KY",
+      "Counter Worker ‖ Jun 2022 – Aug 2023",
+      "• ‖ Took food and game card orders at a busy counter and counted down the cash drawer at close",
+      "EDUCATION",
+      "Southgate Hills High School ‖ Louisville, KY",
+      "High School Diploma ‖ May 2022",
+      "• ‖ Business and marketing pathway; DECA member",
+      "SKILLS",
+      "Register: Cash handling, card and EBT payments, coupons, returns and exchanges",
+      "Systems: NCR POS, self-checkout, Microsoft Excel",
+      "Customer service: Price checks, complaints, rewards sign-ups"
+    ]
+  },
+  "pass": true
+}

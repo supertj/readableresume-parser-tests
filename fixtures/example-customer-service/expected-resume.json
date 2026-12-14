@@ -1,0 +1,166 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Marcus Reed",
+      "email": "marcus.reed@example.com",
+      "phone": "(816) 555-0129",
+      "location": "Kansas City, MO",
+      "url": "linkedin.com/in/marcusreedcs",
+      "summary": "Customer service representative with five years answering billing, order and account questions by phone, chat and email. I take escalated calls for a team of 14 and kept a 94% satisfaction score over the past year."
+    },
+    "workExperiences": [
+      {
+        "company": "Prairieline Home Internet",
+        "jobTitle": "Customer Service Representative",
+        "date": "Feb 2023 – Present",
+        "descriptions": [
+          "Handle about 60 calls and chats a day on billing, outages and plan changes, logging each one in Salesforce",
+          "Kept a 94% customer satisfaction score over the last 12 months against a team goal of 88%",
+          "Take escalated calls for a team of 14 and resolve most without passing them to a supervisor",
+          "Wrote eight help articles on common billing questions; billing calls on those topics fell by about a fifth"
+        ]
+      },
+      {
+        "company": "Kestrel Trail Outfitters",
+        "jobTitle": "Customer Support Specialist",
+        "date": "Aug 2021 – Jan 2023",
+        "descriptions": [
+          "Handled roughly 40 Zendesk tickets a day by email and chat, covering orders, returns and sizing",
+          "Processed refunds and replacements and followed up with customers until each case closed",
+          "Helped train six seasonal agents for the holiday rush"
+        ]
+      },
+      {
+        "company": "Northfield Grocery Co.",
+        "jobTitle": "Cashier",
+        "date": "May 2019 – Jul 2021",
+        "descriptions": [
+          "Ran a register and the customer service desk, handling returns and price questions"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "Sunflower Plains Community College",
+        "degree": "Associate of Arts, Communication",
+        "date": "May 2021",
+        "gpa": "",
+        "descriptions": [
+          "Worked 25 hours a week while enrolled"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Support: Phone, chat and email support, de-escalation, billing questions, refunds",
+        "Systems: Salesforce Service Cloud, Zendesk, Slack, Microsoft Teams",
+        "Typing: 65 words per minute"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "Kansas City, MO",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Overland Park, KS",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[2].location",
+      "value": "Lee's Summit, MO",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "Independence, KS",
+      "reason": "no location field for schools"
+    }
+  ],
+  "textSequence": [
+    "Marcus Reed",
+    "Kansas City, MO",
+    "(816) 555-0129",
+    "marcus.reed@example.com",
+    "linkedin.com/in/marcusreedcs",
+    "SUMMARY",
+    "Customer service representative with five years answering billing, order and account questions by phone, chat and email. I take escalated calls for a team of 14 and kept a 94% satisfaction score over the past year.",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Prairieline Home Internet",
+        "Customer Service Representative",
+        "Feb 2023 – Present",
+        "Kansas City, MO"
+      ]
+    },
+    "Handle about 60 calls and chats a day on billing, outages and plan changes, logging each one in Salesforce",
+    "Kept a 94% customer satisfaction score over the last 12 months against a team goal of 88%",
+    "Take escalated calls for a team of 14 and resolve most without passing them to a supervisor",
+    "Wrote eight help articles on common billing questions; billing calls on those topics fell by about a fifth",
+    {
+      "anyOrder": [
+        "Kestrel Trail Outfitters",
+        "Customer Support Specialist",
+        "Aug 2021 – Jan 2023",
+        "Overland Park, KS"
+      ]
+    },
+    "Handled roughly 40 Zendesk tickets a day by email and chat, covering orders, returns and sizing",
+    "Processed refunds and replacements and followed up with customers until each case closed",
+    "Helped train six seasonal agents for the holiday rush",
+    {
+      "anyOrder": [
+        "Northfield Grocery Co.",
+        "Cashier",
+        "May 2019 – Jul 2021",
+        "Lee's Summit, MO"
+      ]
+    },
+    "Ran a register and the customer service desk, handling returns and price questions",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "Sunflower Plains Community College",
+        "Independence, KS",
+        "Associate of Arts, Communication",
+        "May 2021"
+      ]
+    },
+    "Worked 25 hours a week while enrolled",
+    "SKILLS",
+    "Support: Phone, chat and email support, de-escalation, billing questions, refunds",
+    "Systems: Salesforce Service Cloud, Zendesk, Slack, Microsoft Teams",
+    "Typing: 65 words per minute"
+  ],
+  "template": "example-customer-service",
+  "doc": "resume",
+  "font": "Arial",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Handle about 60 calls and chats a day on billing, outages and plan changes, logging each one in Salesforce",
+    "Kept a 94% customer satisfaction score over the last 12 months against a team goal of 88%",
+    "Take escalated calls for a team of 14 and resolve most without passing them to a supervisor",
+    "Wrote eight help articles on common billing questions; billing calls on those topics fell by about a fifth",
+    "Handled roughly 40 Zendesk tickets a day by email and chat, covering orders, returns and sizing",
+    "Processed refunds and replacements and followed up with customers until each case closed",
+    "Helped train six seasonal agents for the holiday rush",
+    "Ran a register and the customer service desk, handling returns and price questions",
+    "Worked 25 hours a week while enrolled"
+  ]
+}

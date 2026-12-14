@@ -1,0 +1,151 @@
+{
+  "resume": {
+    "profile": {
+      "name": "Lucia Morales",
+      "email": "lucia.morales@example.com",
+      "phone": "(702) 555-0191",
+      "location": "Las Vegas, NV",
+      "url": "linkedin.com/in/luciamorales",
+      "summary": ""
+    },
+    "workExperiences": [
+      {
+        "company": "Silver Mesa Resort and Casino",
+        "jobTitle": "Housekeeping Lead",
+        "date": "Feb 2023 – Present",
+        "descriptions": [
+          "Clean 14 to 16 rooms and suites a shift and inspect rooms for four newer housekeepers",
+          "Scored 96% or higher on every monthly room inspection in 2025",
+          "Trained 12 new housekeepers on our cleaning order, linen standards and chemical safety",
+          "Update room status in HotSOS as I go, so the front desk can release rooms to waiting guests sooner"
+        ]
+      },
+      {
+        "company": "Juniper Flats Inn & Suites",
+        "jobTitle": "Housekeeping Associate",
+        "date": "Mar 2020 – Jan 2023",
+        "descriptions": [
+          "Cleaned and restocked about 15 rooms a shift, including bathrooms, linens and amenities",
+          "Deep cleaned carpets, curtains and furniture in vacant rooms during slow seasons",
+          "Turned in lost items following the hotel's log procedure, including a guest's passport the day before her flight"
+        ]
+      }
+    ],
+    "educations": [
+      {
+        "school": "Red Cliff Valley High School",
+        "date": "May 2019",
+        "gpa": "",
+        "descriptions": [
+          "Completed a hospitality and tourism course"
+        ]
+      }
+    ],
+    "projects": [],
+    "skills": {
+      "featuredSkills": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "descriptions": [
+        "Cleaning: Guest rooms, suites, public areas, deep cleaning, laundry",
+        "Safety: Chemical safety, bloodborne pathogens, lost and found procedures",
+        "Systems: Room status apps, HotSOS, two-way radio",
+        "Languages: Spanish and English (fluent)"
+      ]
+    },
+    "custom": {
+      "descriptions": []
+    }
+  },
+  "outOfScope": [
+    {
+      "path": "workExperiences[0].location",
+      "value": "Las Vegas, NV",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "workExperiences[1].location",
+      "value": "Henderson, NV",
+      "reason": "no location field for jobs"
+    },
+    {
+      "path": "educations[0].location",
+      "value": "Las Vegas, NV",
+      "reason": "no location field for schools"
+    },
+    {
+      "path": "educations[0].degree",
+      "value": "High School Diploma",
+      "reason": "not in the parser's degree list"
+    }
+  ],
+  "textSequence": [
+    "Lucia Morales",
+    "Las Vegas, NV",
+    "(702) 555-0191",
+    "lucia.morales@example.com",
+    "linkedin.com/in/luciamorales",
+    "SKILLS",
+    "Cleaning: Guest rooms, suites, public areas, deep cleaning, laundry",
+    "Safety: Chemical safety, bloodborne pathogens, lost and found procedures",
+    "Systems: Room status apps, HotSOS, two-way radio",
+    "Languages: Spanish and English (fluent)",
+    "EXPERIENCE",
+    {
+      "anyOrder": [
+        "Silver Mesa Resort and Casino",
+        "Housekeeping Lead",
+        "Feb 2023 – Present",
+        "Las Vegas, NV"
+      ]
+    },
+    "Clean 14 to 16 rooms and suites a shift and inspect rooms for four newer housekeepers",
+    "Scored 96% or higher on every monthly room inspection in 2025",
+    "Trained 12 new housekeepers on our cleaning order, linen standards and chemical safety",
+    "Update room status in HotSOS as I go, so the front desk can release rooms to waiting guests sooner",
+    {
+      "anyOrder": [
+        "Juniper Flats Inn & Suites",
+        "Housekeeping Associate",
+        "Mar 2020 – Jan 2023",
+        "Henderson, NV"
+      ]
+    },
+    "Cleaned and restocked about 15 rooms a shift, including bathrooms, linens and amenities",
+    "Deep cleaned carpets, curtains and furniture in vacant rooms during slow seasons",
+    "Turned in lost items following the hotel's log procedure, including a guest's passport the day before her flight",
+    "EDUCATION",
+    {
+      "anyOrder": [
+        "Red Cliff Valley High School",
+        "Las Vegas, NV",
+        "High School Diploma",
+        "May 2019"
+      ]
+    },
+    "Completed a hospitality and tourism course"
+  ],
+  "template": "example-housekeeping",
+  "doc": "resume",
+  "font": "Verdana",
+  "expectedPages": 1,
+  "bulletTexts": [
+    "Cleaning: Guest rooms, suites, public areas, deep cleaning, laundry",
+    "Safety: Chemical safety, bloodborne pathogens, lost and found procedures",
+    "Systems: Room status apps, HotSOS, two-way radio",
+    "Languages: Spanish and English (fluent)",
+    "Clean 14 to 16 rooms and suites a shift and inspect rooms for four newer housekeepers",
+    "Scored 96% or higher on every monthly room inspection in 2025",
+    "Trained 12 new housekeepers on our cleaning order, linen standards and chemical safety",
+    "Update room status in HotSOS as I go, so the front desk can release rooms to waiting guests sooner",
+    "Cleaned and restocked about 15 rooms a shift, including bathrooms, linens and amenities",
+    "Deep cleaned carpets, curtains and furniture in vacant rooms during slow seasons",
+    "Turned in lost items following the hotel's log procedure, including a guest's passport the day before her flight",
+    "Completed a hospitality and tourism course"
+  ]
+}
